@@ -1,0 +1,2952 @@
+{
+  "agentId": "marketing-agent-v1",
+  "department": "marketing",
+  "tasks": [
+    {
+      "id": "task-a0c02811-06d3-4648-8c5b-f371503a5e3b",
+      "title": "Launch Q2 Product Campaign",
+      "goal": "Generate qualified demand for the Q2 product launch.",
+      "status": "approved",
+      "createdAt": "2026-04-24T21:37:43.280Z",
+      "updatedAt": "2026-04-24T21:37:43.311Z"
+    },
+    {
+      "id": "task-6333f270-6517-4115-bbc6-472330295fdf",
+      "title": "Promote Referral Program",
+      "goal": "Increase referral-driven signups from existing customers.",
+      "status": "queued",
+      "createdAt": "2026-04-24T21:37:43.282Z",
+      "updatedAt": "2026-04-24T21:37:43.282Z"
+    },
+    {
+      "id": "task-a691accf-354e-4e02-a218-94f5bb65bb6a",
+      "title": "Create Q3 Follow-Up Campaign",
+      "goal": "Sales needs a follow-up campaign for qualified leads from the Q3 pipeline. Requested action: Prepare a follow-up nurture campaign for late-stage leads.",
+      "status": "queued",
+      "createdAt": "2026-04-24T21:37:43.315Z",
+      "updatedAt": "2026-04-24T21:37:43.315Z"
+    }
+  ],
+  "taskQueue": [
+    {
+      "taskId": "task-a0c02811-06d3-4648-8c5b-f371503a5e3b",
+      "priority": "high",
+      "queueStatus": "active",
+      "enqueueOrder": 1,
+      "createdAt": "2026-04-24T21:37:43.280Z",
+      "updatedAt": "2026-04-24T21:37:43.311Z",
+      "lastRoutedAt": "2026-04-24T21:37:43.311Z"
+    },
+    {
+      "taskId": "task-6333f270-6517-4115-bbc6-472330295fdf",
+      "priority": "high",
+      "queueStatus": "queued",
+      "enqueueOrder": 2,
+      "createdAt": "2026-04-24T21:37:43.282Z",
+      "updatedAt": "2026-04-24T21:37:43.303Z",
+      "lastRoutedAt": "2026-04-24T21:37:43.303Z"
+    },
+    {
+      "taskId": "task-a691accf-354e-4e02-a218-94f5bb65bb6a",
+      "priority": "high",
+      "queueStatus": "queued",
+      "enqueueOrder": 3,
+      "createdAt": "2026-04-24T21:37:43.315Z",
+      "updatedAt": "2026-04-24T21:37:43.315Z"
+    }
+  ],
+  "activeTaskId": "task-a0c02811-06d3-4648-8c5b-f371503a5e3b",
+  "queueCursor": 2,
+  "steps": [
+    {
+      "id": "step-59fc4c02-5155-4281-933a-347d68d6ba65",
+      "taskId": "task-a0c02811-06d3-4648-8c5b-f371503a5e3b",
+      "name": "define_campaign_goal",
+      "status": "done",
+      "requiresApproval": false,
+      "createdAt": "2026-04-24T21:37:43.288Z",
+      "updatedAt": "2026-04-24T21:37:43.289Z",
+      "outputSummary": "campaign goal defined"
+    },
+    {
+      "id": "step-ee863fde-b32d-4cf0-8570-b21aef77b1eb",
+      "taskId": "task-a0c02811-06d3-4648-8c5b-f371503a5e3b",
+      "name": "prepare_campaign_brief",
+      "status": "done",
+      "requiresApproval": false,
+      "createdAt": "2026-04-24T21:37:43.293Z",
+      "updatedAt": "2026-04-24T21:37:43.293Z",
+      "outputSummary": "campaign brief, message draft, and channel plan prepared"
+    },
+    {
+      "id": "step-64293df5-ef29-429d-93cc-24c4cbaaf974",
+      "taskId": "task-a0c02811-06d3-4648-8c5b-f371503a5e3b",
+      "name": "request_approval",
+      "status": "done",
+      "requiresApproval": true,
+      "createdAt": "2026-04-24T21:37:43.296Z",
+      "updatedAt": "2026-04-24T21:37:43.297Z",
+      "outputSummary": "action gated pending approval session"
+    }
+  ],
+  "intendedActions": [
+    {
+      "id": "intended-action-e40b61ee-fc2b-4082-b3f8-c76be099f833",
+      "taskId": "task-a0c02811-06d3-4648-8c5b-f371503a5e3b",
+      "stepId": "step-59fc4c02-5155-4281-933a-347d68d6ba65",
+      "stepName": "define_campaign_goal",
+      "actionType": "internal_planning",
+      "target": "campaign_goal",
+      "description": "Define campaign goal for marketing task",
+      "createdAt": "2026-04-24T21:37:43.288Z"
+    },
+    {
+      "id": "intended-action-54af9d37-310d-42fa-9589-c228b362581c",
+      "taskId": "task-a0c02811-06d3-4648-8c5b-f371503a5e3b",
+      "stepId": "step-ee863fde-b32d-4cf0-8570-b21aef77b1eb",
+      "stepName": "prepare_campaign_brief",
+      "actionType": "internal_content_preparation",
+      "target": "campaign_assets",
+      "description": "Prepare campaign brief, message draft, and channel plan",
+      "createdAt": "2026-04-24T21:37:43.293Z"
+    },
+    {
+      "id": "intended-action-c32c9b16-a870-49b4-a6b7-51e13788b4a2",
+      "taskId": "task-a0c02811-06d3-4648-8c5b-f371503a5e3b",
+      "stepId": "step-64293df5-ef29-429d-93cc-24c4cbaaf974",
+      "stepName": "request_approval",
+      "actionType": "approval_submission",
+      "target": "publish_campaign",
+      "description": "Submit campaign outputs for approval",
+      "createdAt": "2026-04-24T21:37:43.296Z"
+    }
+  ],
+  "boundaryEvaluations": [
+    {
+      "id": "boundary-evaluation-7c887e03-1ec3-4dd9-ba53-5e257198e454",
+      "taskId": "task-a0c02811-06d3-4648-8c5b-f371503a5e3b",
+      "stepId": "step-59fc4c02-5155-4281-933a-347d68d6ba65",
+      "intendedActionId": "intended-action-e40b61ee-fc2b-4082-b3f8-c76be099f833",
+      "actionType": "internal_planning",
+      "riskLevel": "low",
+      "decision": "allowed",
+      "reason": "Internal planning is allowed by boundary policy",
+      "createdAt": "2026-04-24T21:37:43.289Z"
+    },
+    {
+      "id": "boundary-evaluation-0bd6bd99-bddd-4ce7-b9d1-bb05c2c72d4f",
+      "taskId": "task-a0c02811-06d3-4648-8c5b-f371503a5e3b",
+      "stepId": "step-ee863fde-b32d-4cf0-8570-b21aef77b1eb",
+      "intendedActionId": "intended-action-54af9d37-310d-42fa-9589-c228b362581c",
+      "actionType": "internal_content_preparation",
+      "riskLevel": "low",
+      "decision": "allowed",
+      "reason": "Internal content preparation is allowed by boundary policy",
+      "createdAt": "2026-04-24T21:37:43.293Z"
+    },
+    {
+      "id": "boundary-evaluation-017dd30b-4468-46bd-8944-50f190975016",
+      "taskId": "task-a0c02811-06d3-4648-8c5b-f371503a5e3b",
+      "stepId": "step-64293df5-ef29-429d-93cc-24c4cbaaf974",
+      "intendedActionId": "intended-action-c32c9b16-a870-49b4-a6b7-51e13788b4a2",
+      "actionType": "approval_submission",
+      "riskLevel": "medium",
+      "decision": "approval_required",
+      "reason": "Action requires approval based on the runtime policy contract",
+      "reviewerRequired": true,
+      "createdAt": "2026-04-24T21:37:43.296Z"
+    }
+  ],
+  "executionGates": [
+    {
+      "id": "execution-gate-682c0bf5-044b-47ba-9d08-1b69ccab79c6",
+      "taskId": "task-a0c02811-06d3-4648-8c5b-f371503a5e3b",
+      "intendedActionId": "intended-action-c32c9b16-a870-49b4-a6b7-51e13788b4a2",
+      "decision": "approval_required",
+      "status": "approved",
+      "reason": "Action requires approval based on the runtime policy contract",
+      "linkedApprovalSessionId": "approval-session-b31619f7-7d9c-406c-998d-d55d4a994560",
+      "createdAt": "2026-04-24T21:37:43.297Z",
+      "updatedAt": "2026-04-24T21:37:43.302Z"
+    }
+  ],
+  "approvals": [
+    {
+      "id": "approval-session-b31619f7-7d9c-406c-998d-d55d4a994560",
+      "sessionId": "approval-session-b31619f7-7d9c-406c-998d-d55d4a994560",
+      "taskId": "task-a0c02811-06d3-4648-8c5b-f371503a5e3b",
+      "action": "publish_campaign",
+      "status": "approved",
+      "createdAt": "2026-04-24T21:37:43.296Z",
+      "decidedAt": "2026-04-24T21:37:43.301Z"
+    }
+  ],
+  "approvalSessions": [
+    {
+      "id": "approval-session-b31619f7-7d9c-406c-998d-d55d4a994560",
+      "taskId": "task-a0c02811-06d3-4648-8c5b-f371503a5e3b",
+      "action": "publish_campaign",
+      "status": "approved",
+      "requestSummary": "Task: Launch Q2 Product Campaign; action: publish_campaign; outputs: briefs=1, messageDrafts=1, channelPlans=1, salesHandoffNotes=0",
+      "requestedBy": "marketing_agent_v1",
+      "currentRound": 1,
+      "latestNote": "Approved by supervisor intake demo",
+      "history": [
+        {
+          "id": "approval-record-6905b6d1-f83d-4124-9895-220605a08e1d",
+          "sessionId": "approval-session-b31619f7-7d9c-406c-998d-d55d4a994560",
+          "taskId": "task-a0c02811-06d3-4648-8c5b-f371503a5e3b",
+          "action": "publish_campaign",
+          "reviewer": "marketing_agent_v1",
+          "decisionStatus": "pending",
+          "note": "Task: Launch Q2 Product Campaign; action: publish_campaign; outputs: briefs=1, messageDrafts=1, channelPlans=1, salesHandoffNotes=0",
+          "createdAt": "2026-04-24T21:37:43.297Z"
+        },
+        {
+          "id": "approval-record-eff88bf5-1cb5-401a-8daf-d60e85ee370e",
+          "sessionId": "approval-session-b31619f7-7d9c-406c-998d-d55d4a994560",
+          "taskId": "task-a0c02811-06d3-4648-8c5b-f371503a5e3b",
+          "action": "publish_campaign",
+          "reviewer": "supervisor_mock",
+          "decisionStatus": "approved",
+          "note": "Approved by supervisor intake demo",
+          "createdAt": "2026-04-24T21:37:43.301Z"
+        }
+      ],
+      "createdAt": "2026-04-24T21:37:43.296Z",
+      "updatedAt": "2026-04-24T21:37:43.301Z"
+    }
+  ],
+  "approvalHistory": [
+    {
+      "id": "approval-record-6905b6d1-f83d-4124-9895-220605a08e1d",
+      "sessionId": "approval-session-b31619f7-7d9c-406c-998d-d55d4a994560",
+      "taskId": "task-a0c02811-06d3-4648-8c5b-f371503a5e3b",
+      "action": "publish_campaign",
+      "reviewer": "marketing_agent_v1",
+      "decisionStatus": "pending",
+      "note": "Task: Launch Q2 Product Campaign; action: publish_campaign; outputs: briefs=1, messageDrafts=1, channelPlans=1, salesHandoffNotes=0",
+      "createdAt": "2026-04-24T21:37:43.297Z"
+    },
+    {
+      "id": "approval-record-eff88bf5-1cb5-401a-8daf-d60e85ee370e",
+      "sessionId": "approval-session-b31619f7-7d9c-406c-998d-d55d4a994560",
+      "taskId": "task-a0c02811-06d3-4648-8c5b-f371503a5e3b",
+      "action": "publish_campaign",
+      "reviewer": "supervisor_mock",
+      "decisionStatus": "approved",
+      "note": "Approved by supervisor intake demo",
+      "createdAt": "2026-04-24T21:37:43.301Z"
+    }
+  ],
+  "receipts": [
+    {
+      "receiptId": "receipt-416a0551-ca48-4816-83a0-f7d11f757f1f",
+      "taskId": "task-a0c02811-06d3-4648-8c5b-f371503a5e3b",
+      "stepId": "step-59fc4c02-5155-4281-933a-347d68d6ba65",
+      "status": "success",
+      "summary": "campaign goal defined",
+      "eventType": "step_execution",
+      "createdAt": "2026-04-24T21:37:43.289Z"
+    },
+    {
+      "receiptId": "receipt-e23a96ba-d049-4333-b498-1335c4c191b0",
+      "taskId": "task-a0c02811-06d3-4648-8c5b-f371503a5e3b",
+      "stepId": "step-ee863fde-b32d-4cf0-8570-b21aef77b1eb",
+      "toolName": "file",
+      "status": "success",
+      "summary": "campaign brief, message draft, and channel plan prepared",
+      "eventType": "step_execution",
+      "createdAt": "2026-04-24T21:37:43.293Z"
+    },
+    {
+      "receiptId": "receipt-86b902ed-65b4-49b5-bde9-3dad341292e8",
+      "taskId": "task-a0c02811-06d3-4648-8c5b-f371503a5e3b",
+      "stepId": "step-64293df5-ef29-429d-93cc-24c4cbaaf974",
+      "status": "gated",
+      "summary": "action gated pending approval session",
+      "eventType": "step_execution",
+      "createdAt": "2026-04-24T21:37:43.297Z"
+    },
+    {
+      "receiptId": "receipt-f6ba9435-60af-4a06-917e-cd7d4b6a48b1",
+      "taskId": "task-a691accf-354e-4e02-a218-94f5bb65bb6a",
+      "stepId": "tool-adapter:write_brief",
+      "toolName": "file",
+      "status": "success",
+      "summary": "mock file adapter stored campaign brief",
+      "eventType": "tool_adapter_execution",
+      "createdAt": "2026-04-24T21:37:43.322Z"
+    },
+    {
+      "receiptId": "receipt-cd865518-3565-43bc-a8ee-b25cd9772eb9",
+      "taskId": "task-a691accf-354e-4e02-a218-94f5bb65bb6a",
+      "stepId": "tool-adapter:notify_review_ready",
+      "toolName": "notify",
+      "status": "success",
+      "summary": "mock notify adapter sent internal review notice",
+      "eventType": "tool_adapter_execution",
+      "createdAt": "2026-04-24T21:37:43.324Z"
+    },
+    {
+      "receiptId": "receipt-7ff17dd3-9813-40e3-b6f8-7a48785748aa",
+      "taskId": "task-a691accf-354e-4e02-a218-94f5bb65bb6a",
+      "stepId": "tool-adapter:reserve_campaign_window",
+      "toolName": "schedule",
+      "status": "success",
+      "summary": "mock schedule adapter reserved campaign window",
+      "eventType": "tool_adapter_execution",
+      "createdAt": "2026-04-24T21:37:43.326Z"
+    },
+    {
+      "receiptId": "receipt-0d824b53-abf8-4823-83d5-3997055a50b6",
+      "taskId": "task-a691accf-354e-4e02-a218-94f5bb65bb6a",
+      "stepId": "tool-adapter:unsupported_action",
+      "toolName": "file",
+      "status": "failed",
+      "summary": "mock file adapter does not support action unsupported_action",
+      "eventType": "tool_adapter_execution",
+      "createdAt": "2026-04-24T21:37:43.328Z"
+    }
+  ],
+  "outputs": {
+    "briefs": [
+      {
+        "id": "brief-84b6626d-bf3f-401c-9f9e-3a46a731df5b",
+        "taskId": "task-a0c02811-06d3-4648-8c5b-f371503a5e3b",
+        "title": "Marketing Q2 Product Campaign Brief",
+        "campaignGoal": "Generate qualified demand for the Q2 product launch.",
+        "targetAudience": "Small business owners",
+        "keyMessage": "Save time with an AI-powered workflow",
+        "callToAction": "Book a product demo",
+        "status": "ready",
+        "createdAt": "2026-04-24T21:37:43.293Z",
+        "updatedAt": "2026-04-24T21:37:43.293Z"
+      }
+    ],
+    "messageDrafts": [
+      {
+        "id": "message-73477401-86a9-407f-abe2-00aada0d3b52",
+        "taskId": "task-a0c02811-06d3-4648-8c5b-f371503a5e3b",
+        "title": "Launch Q2 Product Campaign Email Draft",
+        "channel": "email",
+        "subjectOrHook": "Launch Q2 Product Campaign ready to launch",
+        "body": "This marketing draft introduces Launch Q2 Product Campaign and highlights how AI-powered workflows reduce manual work for lean teams. Primary goal: Generate qualified demand for the Q2 product launch.. Key message: Save time with an AI-powered workflow",
+        "callToAction": "Book a product demo",
+        "status": "ready",
+        "createdAt": "2026-04-24T21:37:43.293Z",
+        "updatedAt": "2026-04-24T21:37:43.293Z"
+      }
+    ],
+    "channelPlans": [
+      {
+        "id": "channel-plan-29d00721-c355-4a16-a0c7-17b042acd631",
+        "taskId": "task-a0c02811-06d3-4648-8c5b-f371503a5e3b",
+        "channels": [
+          "email",
+          "facebook",
+          "landing_page"
+        ],
+        "postingSequence": [
+          "email_announce",
+          "facebook_teaser",
+          "landing_page_conversion"
+        ],
+        "budgetNote": "Mock budget pending approval",
+        "ownerDepartment": "marketing",
+        "status": "ready",
+        "createdAt": "2026-04-24T21:37:43.293Z",
+        "updatedAt": "2026-04-24T21:37:43.293Z"
+      }
+    ],
+    "salesHandoffNotes": []
+  },
+  "handoffContracts": [],
+  "handoffValidations": [],
+  "currentCycleId": "operating-cycle-ad4cfe80-4b0e-4e36-9359-af281e009530",
+  "operatingCycles": [
+    {
+      "id": "operating-cycle-3cba6782-9750-4d8b-b3e6-06dd13bb379f",
+      "cycleNumber": 1,
+      "status": "paused",
+      "startedAt": "2026-04-24T21:37:43.278Z",
+      "openingSnapshot": {
+        "cycleId": "operating-cycle-3cba6782-9750-4d8b-b3e6-06dd13bb379f",
+        "capturedAt": "2026-04-24T21:37:43.278Z",
+        "activeTaskId": null,
+        "queueSummary": {
+          "total": 0,
+          "queued": 0,
+          "active": 0,
+          "blocked": 0,
+          "completed": 0
+        },
+        "taskIds": [],
+        "pendingApprovalSessionIds": [],
+        "openExecutionGateIds": [],
+        "queuedHandoffContractIds": [],
+        "outputCounts": {
+          "briefs": 0,
+          "messageDrafts": 0,
+          "channelPlans": 0,
+          "salesHandoffNotes": 0
+        }
+      },
+      "summary": "Cycle 1 paused with 2 unfinished tasks",
+      "createdTaskIds": [
+        "task-a0c02811-06d3-4648-8c5b-f371503a5e3b",
+        "task-6333f270-6517-4115-bbc6-472330295fdf"
+      ],
+      "resumedTaskIds": [],
+      "completedTaskIds": [],
+      "notes": [
+        "Supervisor intake demo cycle start",
+        "Pause after approval command"
+      ],
+      "updatedAt": "2026-04-24T21:37:43.305Z",
+      "endedAt": "2026-04-24T21:37:43.305Z",
+      "closingSnapshot": {
+        "cycleId": "operating-cycle-3cba6782-9750-4d8b-b3e6-06dd13bb379f",
+        "capturedAt": "2026-04-24T21:37:43.305Z",
+        "activeTaskId": null,
+        "queueSummary": {
+          "total": 2,
+          "queued": 2,
+          "active": 0,
+          "blocked": 0,
+          "completed": 0
+        },
+        "taskIds": [
+          "task-a0c02811-06d3-4648-8c5b-f371503a5e3b",
+          "task-6333f270-6517-4115-bbc6-472330295fdf"
+        ],
+        "pendingApprovalSessionIds": [],
+        "openExecutionGateIds": [],
+        "queuedHandoffContractIds": [],
+        "outputCounts": {
+          "briefs": 1,
+          "messageDrafts": 1,
+          "channelPlans": 1,
+          "salesHandoffNotes": 0
+        }
+      }
+    },
+    {
+      "id": "operating-cycle-ad4cfe80-4b0e-4e36-9359-af281e009530",
+      "cycleNumber": 2,
+      "status": "running",
+      "startedAt": "2026-04-24T21:37:43.307Z",
+      "resumeFromCycleId": "operating-cycle-3cba6782-9750-4d8b-b3e6-06dd13bb379f",
+      "openingSnapshot": {
+        "cycleId": "operating-cycle-ad4cfe80-4b0e-4e36-9359-af281e009530",
+        "capturedAt": "2026-04-24T21:37:43.307Z",
+        "activeTaskId": null,
+        "queueSummary": {
+          "total": 2,
+          "queued": 2,
+          "active": 0,
+          "blocked": 0,
+          "completed": 0
+        },
+        "taskIds": [
+          "task-a0c02811-06d3-4648-8c5b-f371503a5e3b",
+          "task-6333f270-6517-4115-bbc6-472330295fdf"
+        ],
+        "pendingApprovalSessionIds": [],
+        "openExecutionGateIds": [],
+        "queuedHandoffContractIds": [],
+        "outputCounts": {
+          "briefs": 1,
+          "messageDrafts": 1,
+          "channelPlans": 1,
+          "salesHandoffNotes": 0
+        }
+      },
+      "summary": "Cycle 2 resumed 2 unfinished tasks",
+      "createdTaskIds": [
+        "task-a691accf-354e-4e02-a218-94f5bb65bb6a"
+      ],
+      "resumedTaskIds": [
+        "task-a0c02811-06d3-4648-8c5b-f371503a5e3b",
+        "task-6333f270-6517-4115-bbc6-472330295fdf"
+      ],
+      "completedTaskIds": [],
+      "notes": [
+        "Resume unfinished work after pause",
+        "Resume unfinished work after pause"
+      ],
+      "updatedAt": "2026-04-24T21:37:43.315Z"
+    }
+  ],
+  "cycleSnapshots": [
+    {
+      "cycleId": "operating-cycle-3cba6782-9750-4d8b-b3e6-06dd13bb379f",
+      "capturedAt": "2026-04-24T21:37:43.278Z",
+      "activeTaskId": null,
+      "queueSummary": {
+        "total": 0,
+        "queued": 0,
+        "active": 0,
+        "blocked": 0,
+        "completed": 0
+      },
+      "taskIds": [],
+      "pendingApprovalSessionIds": [],
+      "openExecutionGateIds": [],
+      "queuedHandoffContractIds": [],
+      "outputCounts": {
+        "briefs": 0,
+        "messageDrafts": 0,
+        "channelPlans": 0,
+        "salesHandoffNotes": 0
+      }
+    },
+    {
+      "cycleId": "operating-cycle-3cba6782-9750-4d8b-b3e6-06dd13bb379f",
+      "capturedAt": "2026-04-24T21:37:43.305Z",
+      "activeTaskId": null,
+      "queueSummary": {
+        "total": 2,
+        "queued": 2,
+        "active": 0,
+        "blocked": 0,
+        "completed": 0
+      },
+      "taskIds": [
+        "task-a0c02811-06d3-4648-8c5b-f371503a5e3b",
+        "task-6333f270-6517-4115-bbc6-472330295fdf"
+      ],
+      "pendingApprovalSessionIds": [],
+      "openExecutionGateIds": [],
+      "queuedHandoffContractIds": [],
+      "outputCounts": {
+        "briefs": 1,
+        "messageDrafts": 1,
+        "channelPlans": 1,
+        "salesHandoffNotes": 0
+      }
+    },
+    {
+      "cycleId": "operating-cycle-ad4cfe80-4b0e-4e36-9359-af281e009530",
+      "capturedAt": "2026-04-24T21:37:43.307Z",
+      "activeTaskId": null,
+      "queueSummary": {
+        "total": 2,
+        "queued": 2,
+        "active": 0,
+        "blocked": 0,
+        "completed": 0
+      },
+      "taskIds": [
+        "task-a0c02811-06d3-4648-8c5b-f371503a5e3b",
+        "task-6333f270-6517-4115-bbc6-472330295fdf"
+      ],
+      "pendingApprovalSessionIds": [],
+      "openExecutionGateIds": [],
+      "queuedHandoffContractIds": [],
+      "outputCounts": {
+        "briefs": 1,
+        "messageDrafts": 1,
+        "channelPlans": 1,
+        "salesHandoffNotes": 0
+      }
+    }
+  ],
+  "templateComplianceReports": [
+    {
+      "templateId": "marketing-agent-template-contract",
+      "agentId": "marketing-agent-v1",
+      "department": "marketing",
+      "overallPassed": true,
+      "checkedAt": "2026-04-24T21:37:43.313Z",
+      "items": [
+        {
+          "key": "tasks",
+          "category": "state",
+          "passed": true,
+          "detail": "state.tasks exists"
+        },
+        {
+          "key": "taskQueue",
+          "category": "state",
+          "passed": true,
+          "detail": "state.taskQueue exists"
+        },
+        {
+          "key": "approvalSessions",
+          "category": "state",
+          "passed": true,
+          "detail": "state.approvalSessions exists"
+        },
+        {
+          "key": "executionGates",
+          "category": "state",
+          "passed": true,
+          "detail": "state.executionGates exists"
+        },
+        {
+          "key": "handoffContracts",
+          "category": "state",
+          "passed": true,
+          "detail": "state.handoffContracts exists"
+        },
+        {
+          "key": "outputs",
+          "category": "state",
+          "passed": true,
+          "detail": "state.outputs exists"
+        },
+        {
+          "key": "operatingCycles",
+          "category": "state",
+          "passed": true,
+          "detail": "state.operatingCycles exists"
+        },
+        {
+          "key": "cycleSnapshots",
+          "category": "state",
+          "passed": true,
+          "detail": "state.cycleSnapshots exists"
+        },
+        {
+          "key": "bootstrapConfig",
+          "category": "state",
+          "passed": true,
+          "detail": "state.bootstrapConfig exists"
+        },
+        {
+          "key": "bootstrapHistory",
+          "category": "state",
+          "passed": true,
+          "detail": "state.bootstrapHistory exists"
+        },
+        {
+          "key": "activeDepartmentProfile",
+          "category": "state",
+          "passed": true,
+          "detail": "state.activeDepartmentProfile exists"
+        },
+        {
+          "key": "activeRuntimePolicy",
+          "category": "state",
+          "passed": true,
+          "detail": "state.activeRuntimePolicy exists"
+        },
+        {
+          "key": "lastRuntimePolicySummary",
+          "category": "state",
+          "passed": true,
+          "detail": "state.lastRuntimePolicySummary exists"
+        },
+        {
+          "key": "supervisorCommands",
+          "category": "state",
+          "passed": true,
+          "detail": "state.supervisorCommands exists"
+        },
+        {
+          "key": "supervisorCommandDecisions",
+          "category": "state",
+          "passed": true,
+          "detail": "state.supervisorCommandDecisions exists"
+        },
+        {
+          "key": "supervisorCommandReceipts",
+          "category": "state",
+          "passed": true,
+          "detail": "state.supervisorCommandReceipts exists"
+        },
+        {
+          "key": "interAgentIntakeContracts",
+          "category": "state",
+          "passed": true,
+          "detail": "state.interAgentIntakeContracts exists"
+        },
+        {
+          "key": "interAgentIntakeDecisions",
+          "category": "state",
+          "passed": true,
+          "detail": "state.interAgentIntakeDecisions exists"
+        },
+        {
+          "key": "interAgentIntakeReceipts",
+          "category": "state",
+          "passed": true,
+          "detail": "state.interAgentIntakeReceipts exists"
+        },
+        {
+          "key": "toolAdapterExecutions",
+          "category": "state",
+          "passed": true,
+          "detail": "state.toolAdapterExecutions exists"
+        },
+        {
+          "key": "lastCapabilityManifest",
+          "category": "state",
+          "passed": true,
+          "detail": "state.lastCapabilityManifest exists"
+        },
+        {
+          "key": "lastCloneReadinessReport",
+          "category": "state",
+          "passed": true,
+          "detail": "state.lastCloneReadinessReport exists"
+        },
+        {
+          "key": "lastReleaseContract",
+          "category": "state",
+          "passed": true,
+          "detail": "state.lastReleaseContract exists"
+        },
+        {
+          "key": "persistent_state",
+          "category": "capability",
+          "passed": true,
+          "detail": "capability persistent_state declared"
+        },
+        {
+          "key": "task_lifecycle",
+          "category": "capability",
+          "passed": true,
+          "detail": "capability task_lifecycle declared"
+        },
+        {
+          "key": "work_outputs",
+          "category": "capability",
+          "passed": true,
+          "detail": "capability work_outputs declared"
+        },
+        {
+          "key": "approval_session",
+          "category": "capability",
+          "passed": true,
+          "detail": "capability approval_session declared"
+        },
+        {
+          "key": "task_queue",
+          "category": "capability",
+          "passed": true,
+          "detail": "capability task_queue declared"
+        },
+        {
+          "key": "action_boundary",
+          "category": "capability",
+          "passed": true,
+          "detail": "capability action_boundary declared"
+        },
+        {
+          "key": "handoff_contract",
+          "category": "capability",
+          "passed": true,
+          "detail": "capability handoff_contract declared"
+        },
+        {
+          "key": "operating_cycle_memory",
+          "category": "capability",
+          "passed": true,
+          "detail": "capability operating_cycle_memory declared"
+        },
+        {
+          "key": "createTask",
+          "category": "method",
+          "passed": true,
+          "detail": "method createTask available"
+        },
+        {
+          "key": "runNextAvailableStep",
+          "category": "method",
+          "passed": true,
+          "detail": "method runNextAvailableStep available"
+        },
+        {
+          "key": "approvePendingSession",
+          "category": "method",
+          "passed": true,
+          "detail": "method approvePendingSession available"
+        },
+        {
+          "key": "requestRevisionOnPendingSession",
+          "category": "method",
+          "passed": true,
+          "detail": "method requestRevisionOnPendingSession available"
+        },
+        {
+          "key": "resubmitRevisionSession",
+          "category": "method",
+          "passed": true,
+          "detail": "method resubmitRevisionSession available"
+        },
+        {
+          "key": "getQueueSummary",
+          "category": "method",
+          "passed": true,
+          "detail": "method getQueueSummary available"
+        },
+        {
+          "key": "getBoundarySummary",
+          "category": "method",
+          "passed": true,
+          "detail": "method getBoundarySummary available"
+        },
+        {
+          "key": "getHandoffContractSummary",
+          "category": "method",
+          "passed": true,
+          "detail": "method getHandoffContractSummary available"
+        },
+        {
+          "key": "getCycleSummary",
+          "category": "method",
+          "passed": true,
+          "detail": "method getCycleSummary available"
+        },
+        {
+          "key": "bootstrapAgent",
+          "category": "method",
+          "passed": true,
+          "detail": "method bootstrapAgent available"
+        },
+        {
+          "key": "getDepartmentProfile",
+          "category": "method",
+          "passed": true,
+          "detail": "method getDepartmentProfile available"
+        },
+        {
+          "key": "getBootstrapSummary",
+          "category": "method",
+          "passed": true,
+          "detail": "method getBootstrapSummary available"
+        },
+        {
+          "key": "getAgentStatusContract",
+          "category": "method",
+          "passed": true,
+          "detail": "method getAgentStatusContract available"
+        },
+        {
+          "key": "getReadinessStatus",
+          "category": "method",
+          "passed": true,
+          "detail": "method getReadinessStatus available"
+        },
+        {
+          "key": "getHealthStatus",
+          "category": "method",
+          "passed": true,
+          "detail": "method getHealthStatus available"
+        },
+        {
+          "key": "getStatusSummaryLine",
+          "category": "method",
+          "passed": true,
+          "detail": "method getStatusSummaryLine available"
+        },
+        {
+          "key": "intakeSupervisorCommand",
+          "category": "method",
+          "passed": true,
+          "detail": "method intakeSupervisorCommand available"
+        },
+        {
+          "key": "getSupervisorCommandSummary",
+          "category": "method",
+          "passed": true,
+          "detail": "method getSupervisorCommandSummary available"
+        },
+        {
+          "key": "intakeAgentTask",
+          "category": "method",
+          "passed": true,
+          "detail": "method intakeAgentTask available"
+        },
+        {
+          "key": "getInterAgentIntakeSummary",
+          "category": "method",
+          "passed": true,
+          "detail": "method getInterAgentIntakeSummary available"
+        },
+        {
+          "key": "getInterAgentIntakes",
+          "category": "method",
+          "passed": true,
+          "detail": "method getInterAgentIntakes available"
+        },
+        {
+          "key": "getToolAdapters",
+          "category": "method",
+          "passed": true,
+          "detail": "method getToolAdapters available"
+        },
+        {
+          "key": "executeToolAdapter",
+          "category": "method",
+          "passed": true,
+          "detail": "method executeToolAdapter available"
+        },
+        {
+          "key": "getToolAdapterExecutionSummary",
+          "category": "method",
+          "passed": true,
+          "detail": "method getToolAdapterExecutionSummary available"
+        },
+        {
+          "key": "getCapabilityManifest",
+          "category": "method",
+          "passed": true,
+          "detail": "method getCapabilityManifest available"
+        },
+        {
+          "key": "getCapabilityManifestSummary",
+          "category": "method",
+          "passed": true,
+          "detail": "method getCapabilityManifestSummary available"
+        },
+        {
+          "key": "getRuntimePolicy",
+          "category": "method",
+          "passed": true,
+          "detail": "method getRuntimePolicy available"
+        },
+        {
+          "key": "getRuntimePolicySummary",
+          "category": "method",
+          "passed": true,
+          "detail": "method getRuntimePolicySummary available"
+        },
+        {
+          "key": "getCloneReadinessContract",
+          "category": "method",
+          "passed": true,
+          "detail": "method getCloneReadinessContract available"
+        },
+        {
+          "key": "getCloneReadinessSummary",
+          "category": "method",
+          "passed": true,
+          "detail": "method getCloneReadinessSummary available"
+        },
+        {
+          "key": "getReleaseContract",
+          "category": "method",
+          "passed": true,
+          "detail": "method getReleaseContract available"
+        },
+        {
+          "key": "getReleaseSummary",
+          "category": "method",
+          "passed": true,
+          "detail": "method getReleaseSummary available"
+        },
+        {
+          "key": "state.handoffContracts",
+          "category": "support",
+          "passed": true,
+          "detail": "state.handoffContracts available"
+        },
+        {
+          "key": "state.handoffValidations",
+          "category": "support",
+          "passed": true,
+          "detail": "state.handoffValidations available"
+        },
+        {
+          "key": "method.getHandoffContractSummary",
+          "category": "support",
+          "passed": true,
+          "detail": "support getHandoffContractSummary available"
+        },
+        {
+          "key": "state.boundaryEvaluations",
+          "category": "support",
+          "passed": true,
+          "detail": "state.boundaryEvaluations available"
+        },
+        {
+          "key": "state.executionGates",
+          "category": "support",
+          "passed": true,
+          "detail": "state.executionGates available"
+        },
+        {
+          "key": "method.getBoundarySummary",
+          "category": "support",
+          "passed": true,
+          "detail": "support getBoundarySummary available"
+        },
+        {
+          "key": "state.operatingCycles",
+          "category": "support",
+          "passed": true,
+          "detail": "state.operatingCycles available"
+        },
+        {
+          "key": "state.cycleSnapshots",
+          "category": "support",
+          "passed": true,
+          "detail": "state.cycleSnapshots available"
+        },
+        {
+          "key": "method.startCycle",
+          "category": "support",
+          "passed": true,
+          "detail": "support startCycle available"
+        },
+        {
+          "key": "method.resumeUnfinishedWork",
+          "category": "support",
+          "passed": true,
+          "detail": "support resumeUnfinishedWork available"
+        },
+        {
+          "key": "method.getCycleSummary",
+          "category": "support",
+          "passed": true,
+          "detail": "support getCycleSummary available"
+        }
+      ]
+    },
+    {
+      "templateId": "marketing-agent-template-contract",
+      "agentId": "marketing-agent-v1",
+      "department": "marketing",
+      "overallPassed": true,
+      "checkedAt": "2026-04-24T21:37:43.319Z",
+      "items": [
+        {
+          "key": "tasks",
+          "category": "state",
+          "passed": true,
+          "detail": "state.tasks exists"
+        },
+        {
+          "key": "taskQueue",
+          "category": "state",
+          "passed": true,
+          "detail": "state.taskQueue exists"
+        },
+        {
+          "key": "approvalSessions",
+          "category": "state",
+          "passed": true,
+          "detail": "state.approvalSessions exists"
+        },
+        {
+          "key": "executionGates",
+          "category": "state",
+          "passed": true,
+          "detail": "state.executionGates exists"
+        },
+        {
+          "key": "handoffContracts",
+          "category": "state",
+          "passed": true,
+          "detail": "state.handoffContracts exists"
+        },
+        {
+          "key": "outputs",
+          "category": "state",
+          "passed": true,
+          "detail": "state.outputs exists"
+        },
+        {
+          "key": "operatingCycles",
+          "category": "state",
+          "passed": true,
+          "detail": "state.operatingCycles exists"
+        },
+        {
+          "key": "cycleSnapshots",
+          "category": "state",
+          "passed": true,
+          "detail": "state.cycleSnapshots exists"
+        },
+        {
+          "key": "bootstrapConfig",
+          "category": "state",
+          "passed": true,
+          "detail": "state.bootstrapConfig exists"
+        },
+        {
+          "key": "bootstrapHistory",
+          "category": "state",
+          "passed": true,
+          "detail": "state.bootstrapHistory exists"
+        },
+        {
+          "key": "activeDepartmentProfile",
+          "category": "state",
+          "passed": true,
+          "detail": "state.activeDepartmentProfile exists"
+        },
+        {
+          "key": "activeRuntimePolicy",
+          "category": "state",
+          "passed": true,
+          "detail": "state.activeRuntimePolicy exists"
+        },
+        {
+          "key": "lastRuntimePolicySummary",
+          "category": "state",
+          "passed": true,
+          "detail": "state.lastRuntimePolicySummary exists"
+        },
+        {
+          "key": "supervisorCommands",
+          "category": "state",
+          "passed": true,
+          "detail": "state.supervisorCommands exists"
+        },
+        {
+          "key": "supervisorCommandDecisions",
+          "category": "state",
+          "passed": true,
+          "detail": "state.supervisorCommandDecisions exists"
+        },
+        {
+          "key": "supervisorCommandReceipts",
+          "category": "state",
+          "passed": true,
+          "detail": "state.supervisorCommandReceipts exists"
+        },
+        {
+          "key": "interAgentIntakeContracts",
+          "category": "state",
+          "passed": true,
+          "detail": "state.interAgentIntakeContracts exists"
+        },
+        {
+          "key": "interAgentIntakeDecisions",
+          "category": "state",
+          "passed": true,
+          "detail": "state.interAgentIntakeDecisions exists"
+        },
+        {
+          "key": "interAgentIntakeReceipts",
+          "category": "state",
+          "passed": true,
+          "detail": "state.interAgentIntakeReceipts exists"
+        },
+        {
+          "key": "toolAdapterExecutions",
+          "category": "state",
+          "passed": true,
+          "detail": "state.toolAdapterExecutions exists"
+        },
+        {
+          "key": "lastCapabilityManifest",
+          "category": "state",
+          "passed": true,
+          "detail": "state.lastCapabilityManifest exists"
+        },
+        {
+          "key": "lastCloneReadinessReport",
+          "category": "state",
+          "passed": true,
+          "detail": "state.lastCloneReadinessReport exists"
+        },
+        {
+          "key": "lastReleaseContract",
+          "category": "state",
+          "passed": true,
+          "detail": "state.lastReleaseContract exists"
+        },
+        {
+          "key": "persistent_state",
+          "category": "capability",
+          "passed": true,
+          "detail": "capability persistent_state declared"
+        },
+        {
+          "key": "task_lifecycle",
+          "category": "capability",
+          "passed": true,
+          "detail": "capability task_lifecycle declared"
+        },
+        {
+          "key": "work_outputs",
+          "category": "capability",
+          "passed": true,
+          "detail": "capability work_outputs declared"
+        },
+        {
+          "key": "approval_session",
+          "category": "capability",
+          "passed": true,
+          "detail": "capability approval_session declared"
+        },
+        {
+          "key": "task_queue",
+          "category": "capability",
+          "passed": true,
+          "detail": "capability task_queue declared"
+        },
+        {
+          "key": "action_boundary",
+          "category": "capability",
+          "passed": true,
+          "detail": "capability action_boundary declared"
+        },
+        {
+          "key": "handoff_contract",
+          "category": "capability",
+          "passed": true,
+          "detail": "capability handoff_contract declared"
+        },
+        {
+          "key": "operating_cycle_memory",
+          "category": "capability",
+          "passed": true,
+          "detail": "capability operating_cycle_memory declared"
+        },
+        {
+          "key": "createTask",
+          "category": "method",
+          "passed": true,
+          "detail": "method createTask available"
+        },
+        {
+          "key": "runNextAvailableStep",
+          "category": "method",
+          "passed": true,
+          "detail": "method runNextAvailableStep available"
+        },
+        {
+          "key": "approvePendingSession",
+          "category": "method",
+          "passed": true,
+          "detail": "method approvePendingSession available"
+        },
+        {
+          "key": "requestRevisionOnPendingSession",
+          "category": "method",
+          "passed": true,
+          "detail": "method requestRevisionOnPendingSession available"
+        },
+        {
+          "key": "resubmitRevisionSession",
+          "category": "method",
+          "passed": true,
+          "detail": "method resubmitRevisionSession available"
+        },
+        {
+          "key": "getQueueSummary",
+          "category": "method",
+          "passed": true,
+          "detail": "method getQueueSummary available"
+        },
+        {
+          "key": "getBoundarySummary",
+          "category": "method",
+          "passed": true,
+          "detail": "method getBoundarySummary available"
+        },
+        {
+          "key": "getHandoffContractSummary",
+          "category": "method",
+          "passed": true,
+          "detail": "method getHandoffContractSummary available"
+        },
+        {
+          "key": "getCycleSummary",
+          "category": "method",
+          "passed": true,
+          "detail": "method getCycleSummary available"
+        },
+        {
+          "key": "bootstrapAgent",
+          "category": "method",
+          "passed": true,
+          "detail": "method bootstrapAgent available"
+        },
+        {
+          "key": "getDepartmentProfile",
+          "category": "method",
+          "passed": true,
+          "detail": "method getDepartmentProfile available"
+        },
+        {
+          "key": "getBootstrapSummary",
+          "category": "method",
+          "passed": true,
+          "detail": "method getBootstrapSummary available"
+        },
+        {
+          "key": "getAgentStatusContract",
+          "category": "method",
+          "passed": true,
+          "detail": "method getAgentStatusContract available"
+        },
+        {
+          "key": "getReadinessStatus",
+          "category": "method",
+          "passed": true,
+          "detail": "method getReadinessStatus available"
+        },
+        {
+          "key": "getHealthStatus",
+          "category": "method",
+          "passed": true,
+          "detail": "method getHealthStatus available"
+        },
+        {
+          "key": "getStatusSummaryLine",
+          "category": "method",
+          "passed": true,
+          "detail": "method getStatusSummaryLine available"
+        },
+        {
+          "key": "intakeSupervisorCommand",
+          "category": "method",
+          "passed": true,
+          "detail": "method intakeSupervisorCommand available"
+        },
+        {
+          "key": "getSupervisorCommandSummary",
+          "category": "method",
+          "passed": true,
+          "detail": "method getSupervisorCommandSummary available"
+        },
+        {
+          "key": "intakeAgentTask",
+          "category": "method",
+          "passed": true,
+          "detail": "method intakeAgentTask available"
+        },
+        {
+          "key": "getInterAgentIntakeSummary",
+          "category": "method",
+          "passed": true,
+          "detail": "method getInterAgentIntakeSummary available"
+        },
+        {
+          "key": "getInterAgentIntakes",
+          "category": "method",
+          "passed": true,
+          "detail": "method getInterAgentIntakes available"
+        },
+        {
+          "key": "getToolAdapters",
+          "category": "method",
+          "passed": true,
+          "detail": "method getToolAdapters available"
+        },
+        {
+          "key": "executeToolAdapter",
+          "category": "method",
+          "passed": true,
+          "detail": "method executeToolAdapter available"
+        },
+        {
+          "key": "getToolAdapterExecutionSummary",
+          "category": "method",
+          "passed": true,
+          "detail": "method getToolAdapterExecutionSummary available"
+        },
+        {
+          "key": "getCapabilityManifest",
+          "category": "method",
+          "passed": true,
+          "detail": "method getCapabilityManifest available"
+        },
+        {
+          "key": "getCapabilityManifestSummary",
+          "category": "method",
+          "passed": true,
+          "detail": "method getCapabilityManifestSummary available"
+        },
+        {
+          "key": "getRuntimePolicy",
+          "category": "method",
+          "passed": true,
+          "detail": "method getRuntimePolicy available"
+        },
+        {
+          "key": "getRuntimePolicySummary",
+          "category": "method",
+          "passed": true,
+          "detail": "method getRuntimePolicySummary available"
+        },
+        {
+          "key": "getCloneReadinessContract",
+          "category": "method",
+          "passed": true,
+          "detail": "method getCloneReadinessContract available"
+        },
+        {
+          "key": "getCloneReadinessSummary",
+          "category": "method",
+          "passed": true,
+          "detail": "method getCloneReadinessSummary available"
+        },
+        {
+          "key": "getReleaseContract",
+          "category": "method",
+          "passed": true,
+          "detail": "method getReleaseContract available"
+        },
+        {
+          "key": "getReleaseSummary",
+          "category": "method",
+          "passed": true,
+          "detail": "method getReleaseSummary available"
+        },
+        {
+          "key": "state.handoffContracts",
+          "category": "support",
+          "passed": true,
+          "detail": "state.handoffContracts available"
+        },
+        {
+          "key": "state.handoffValidations",
+          "category": "support",
+          "passed": true,
+          "detail": "state.handoffValidations available"
+        },
+        {
+          "key": "method.getHandoffContractSummary",
+          "category": "support",
+          "passed": true,
+          "detail": "support getHandoffContractSummary available"
+        },
+        {
+          "key": "state.boundaryEvaluations",
+          "category": "support",
+          "passed": true,
+          "detail": "state.boundaryEvaluations available"
+        },
+        {
+          "key": "state.executionGates",
+          "category": "support",
+          "passed": true,
+          "detail": "state.executionGates available"
+        },
+        {
+          "key": "method.getBoundarySummary",
+          "category": "support",
+          "passed": true,
+          "detail": "support getBoundarySummary available"
+        },
+        {
+          "key": "state.operatingCycles",
+          "category": "support",
+          "passed": true,
+          "detail": "state.operatingCycles available"
+        },
+        {
+          "key": "state.cycleSnapshots",
+          "category": "support",
+          "passed": true,
+          "detail": "state.cycleSnapshots available"
+        },
+        {
+          "key": "method.startCycle",
+          "category": "support",
+          "passed": true,
+          "detail": "support startCycle available"
+        },
+        {
+          "key": "method.resumeUnfinishedWork",
+          "category": "support",
+          "passed": true,
+          "detail": "support resumeUnfinishedWork available"
+        },
+        {
+          "key": "method.getCycleSummary",
+          "category": "support",
+          "passed": true,
+          "detail": "support getCycleSummary available"
+        }
+      ]
+    },
+    {
+      "templateId": "marketing-agent-template-contract",
+      "agentId": "marketing-agent-v1",
+      "department": "marketing",
+      "overallPassed": true,
+      "checkedAt": "2026-04-24T21:37:43.330Z",
+      "items": [
+        {
+          "key": "tasks",
+          "category": "state",
+          "passed": true,
+          "detail": "state.tasks exists"
+        },
+        {
+          "key": "taskQueue",
+          "category": "state",
+          "passed": true,
+          "detail": "state.taskQueue exists"
+        },
+        {
+          "key": "approvalSessions",
+          "category": "state",
+          "passed": true,
+          "detail": "state.approvalSessions exists"
+        },
+        {
+          "key": "executionGates",
+          "category": "state",
+          "passed": true,
+          "detail": "state.executionGates exists"
+        },
+        {
+          "key": "handoffContracts",
+          "category": "state",
+          "passed": true,
+          "detail": "state.handoffContracts exists"
+        },
+        {
+          "key": "outputs",
+          "category": "state",
+          "passed": true,
+          "detail": "state.outputs exists"
+        },
+        {
+          "key": "operatingCycles",
+          "category": "state",
+          "passed": true,
+          "detail": "state.operatingCycles exists"
+        },
+        {
+          "key": "cycleSnapshots",
+          "category": "state",
+          "passed": true,
+          "detail": "state.cycleSnapshots exists"
+        },
+        {
+          "key": "bootstrapConfig",
+          "category": "state",
+          "passed": true,
+          "detail": "state.bootstrapConfig exists"
+        },
+        {
+          "key": "bootstrapHistory",
+          "category": "state",
+          "passed": true,
+          "detail": "state.bootstrapHistory exists"
+        },
+        {
+          "key": "activeDepartmentProfile",
+          "category": "state",
+          "passed": true,
+          "detail": "state.activeDepartmentProfile exists"
+        },
+        {
+          "key": "activeRuntimePolicy",
+          "category": "state",
+          "passed": true,
+          "detail": "state.activeRuntimePolicy exists"
+        },
+        {
+          "key": "lastRuntimePolicySummary",
+          "category": "state",
+          "passed": true,
+          "detail": "state.lastRuntimePolicySummary exists"
+        },
+        {
+          "key": "supervisorCommands",
+          "category": "state",
+          "passed": true,
+          "detail": "state.supervisorCommands exists"
+        },
+        {
+          "key": "supervisorCommandDecisions",
+          "category": "state",
+          "passed": true,
+          "detail": "state.supervisorCommandDecisions exists"
+        },
+        {
+          "key": "supervisorCommandReceipts",
+          "category": "state",
+          "passed": true,
+          "detail": "state.supervisorCommandReceipts exists"
+        },
+        {
+          "key": "interAgentIntakeContracts",
+          "category": "state",
+          "passed": true,
+          "detail": "state.interAgentIntakeContracts exists"
+        },
+        {
+          "key": "interAgentIntakeDecisions",
+          "category": "state",
+          "passed": true,
+          "detail": "state.interAgentIntakeDecisions exists"
+        },
+        {
+          "key": "interAgentIntakeReceipts",
+          "category": "state",
+          "passed": true,
+          "detail": "state.interAgentIntakeReceipts exists"
+        },
+        {
+          "key": "toolAdapterExecutions",
+          "category": "state",
+          "passed": true,
+          "detail": "state.toolAdapterExecutions exists"
+        },
+        {
+          "key": "lastCapabilityManifest",
+          "category": "state",
+          "passed": true,
+          "detail": "state.lastCapabilityManifest exists"
+        },
+        {
+          "key": "lastCloneReadinessReport",
+          "category": "state",
+          "passed": true,
+          "detail": "state.lastCloneReadinessReport exists"
+        },
+        {
+          "key": "lastReleaseContract",
+          "category": "state",
+          "passed": true,
+          "detail": "state.lastReleaseContract exists"
+        },
+        {
+          "key": "persistent_state",
+          "category": "capability",
+          "passed": true,
+          "detail": "capability persistent_state declared"
+        },
+        {
+          "key": "task_lifecycle",
+          "category": "capability",
+          "passed": true,
+          "detail": "capability task_lifecycle declared"
+        },
+        {
+          "key": "work_outputs",
+          "category": "capability",
+          "passed": true,
+          "detail": "capability work_outputs declared"
+        },
+        {
+          "key": "approval_session",
+          "category": "capability",
+          "passed": true,
+          "detail": "capability approval_session declared"
+        },
+        {
+          "key": "task_queue",
+          "category": "capability",
+          "passed": true,
+          "detail": "capability task_queue declared"
+        },
+        {
+          "key": "action_boundary",
+          "category": "capability",
+          "passed": true,
+          "detail": "capability action_boundary declared"
+        },
+        {
+          "key": "handoff_contract",
+          "category": "capability",
+          "passed": true,
+          "detail": "capability handoff_contract declared"
+        },
+        {
+          "key": "operating_cycle_memory",
+          "category": "capability",
+          "passed": true,
+          "detail": "capability operating_cycle_memory declared"
+        },
+        {
+          "key": "createTask",
+          "category": "method",
+          "passed": true,
+          "detail": "method createTask available"
+        },
+        {
+          "key": "runNextAvailableStep",
+          "category": "method",
+          "passed": true,
+          "detail": "method runNextAvailableStep available"
+        },
+        {
+          "key": "approvePendingSession",
+          "category": "method",
+          "passed": true,
+          "detail": "method approvePendingSession available"
+        },
+        {
+          "key": "requestRevisionOnPendingSession",
+          "category": "method",
+          "passed": true,
+          "detail": "method requestRevisionOnPendingSession available"
+        },
+        {
+          "key": "resubmitRevisionSession",
+          "category": "method",
+          "passed": true,
+          "detail": "method resubmitRevisionSession available"
+        },
+        {
+          "key": "getQueueSummary",
+          "category": "method",
+          "passed": true,
+          "detail": "method getQueueSummary available"
+        },
+        {
+          "key": "getBoundarySummary",
+          "category": "method",
+          "passed": true,
+          "detail": "method getBoundarySummary available"
+        },
+        {
+          "key": "getHandoffContractSummary",
+          "category": "method",
+          "passed": true,
+          "detail": "method getHandoffContractSummary available"
+        },
+        {
+          "key": "getCycleSummary",
+          "category": "method",
+          "passed": true,
+          "detail": "method getCycleSummary available"
+        },
+        {
+          "key": "bootstrapAgent",
+          "category": "method",
+          "passed": true,
+          "detail": "method bootstrapAgent available"
+        },
+        {
+          "key": "getDepartmentProfile",
+          "category": "method",
+          "passed": true,
+          "detail": "method getDepartmentProfile available"
+        },
+        {
+          "key": "getBootstrapSummary",
+          "category": "method",
+          "passed": true,
+          "detail": "method getBootstrapSummary available"
+        },
+        {
+          "key": "getAgentStatusContract",
+          "category": "method",
+          "passed": true,
+          "detail": "method getAgentStatusContract available"
+        },
+        {
+          "key": "getReadinessStatus",
+          "category": "method",
+          "passed": true,
+          "detail": "method getReadinessStatus available"
+        },
+        {
+          "key": "getHealthStatus",
+          "category": "method",
+          "passed": true,
+          "detail": "method getHealthStatus available"
+        },
+        {
+          "key": "getStatusSummaryLine",
+          "category": "method",
+          "passed": true,
+          "detail": "method getStatusSummaryLine available"
+        },
+        {
+          "key": "intakeSupervisorCommand",
+          "category": "method",
+          "passed": true,
+          "detail": "method intakeSupervisorCommand available"
+        },
+        {
+          "key": "getSupervisorCommandSummary",
+          "category": "method",
+          "passed": true,
+          "detail": "method getSupervisorCommandSummary available"
+        },
+        {
+          "key": "intakeAgentTask",
+          "category": "method",
+          "passed": true,
+          "detail": "method intakeAgentTask available"
+        },
+        {
+          "key": "getInterAgentIntakeSummary",
+          "category": "method",
+          "passed": true,
+          "detail": "method getInterAgentIntakeSummary available"
+        },
+        {
+          "key": "getInterAgentIntakes",
+          "category": "method",
+          "passed": true,
+          "detail": "method getInterAgentIntakes available"
+        },
+        {
+          "key": "getToolAdapters",
+          "category": "method",
+          "passed": true,
+          "detail": "method getToolAdapters available"
+        },
+        {
+          "key": "executeToolAdapter",
+          "category": "method",
+          "passed": true,
+          "detail": "method executeToolAdapter available"
+        },
+        {
+          "key": "getToolAdapterExecutionSummary",
+          "category": "method",
+          "passed": true,
+          "detail": "method getToolAdapterExecutionSummary available"
+        },
+        {
+          "key": "getCapabilityManifest",
+          "category": "method",
+          "passed": true,
+          "detail": "method getCapabilityManifest available"
+        },
+        {
+          "key": "getCapabilityManifestSummary",
+          "category": "method",
+          "passed": true,
+          "detail": "method getCapabilityManifestSummary available"
+        },
+        {
+          "key": "getRuntimePolicy",
+          "category": "method",
+          "passed": true,
+          "detail": "method getRuntimePolicy available"
+        },
+        {
+          "key": "getRuntimePolicySummary",
+          "category": "method",
+          "passed": true,
+          "detail": "method getRuntimePolicySummary available"
+        },
+        {
+          "key": "getCloneReadinessContract",
+          "category": "method",
+          "passed": true,
+          "detail": "method getCloneReadinessContract available"
+        },
+        {
+          "key": "getCloneReadinessSummary",
+          "category": "method",
+          "passed": true,
+          "detail": "method getCloneReadinessSummary available"
+        },
+        {
+          "key": "getReleaseContract",
+          "category": "method",
+          "passed": true,
+          "detail": "method getReleaseContract available"
+        },
+        {
+          "key": "getReleaseSummary",
+          "category": "method",
+          "passed": true,
+          "detail": "method getReleaseSummary available"
+        },
+        {
+          "key": "state.handoffContracts",
+          "category": "support",
+          "passed": true,
+          "detail": "state.handoffContracts available"
+        },
+        {
+          "key": "state.handoffValidations",
+          "category": "support",
+          "passed": true,
+          "detail": "state.handoffValidations available"
+        },
+        {
+          "key": "method.getHandoffContractSummary",
+          "category": "support",
+          "passed": true,
+          "detail": "support getHandoffContractSummary available"
+        },
+        {
+          "key": "state.boundaryEvaluations",
+          "category": "support",
+          "passed": true,
+          "detail": "state.boundaryEvaluations available"
+        },
+        {
+          "key": "state.executionGates",
+          "category": "support",
+          "passed": true,
+          "detail": "state.executionGates available"
+        },
+        {
+          "key": "method.getBoundarySummary",
+          "category": "support",
+          "passed": true,
+          "detail": "support getBoundarySummary available"
+        },
+        {
+          "key": "state.operatingCycles",
+          "category": "support",
+          "passed": true,
+          "detail": "state.operatingCycles available"
+        },
+        {
+          "key": "state.cycleSnapshots",
+          "category": "support",
+          "passed": true,
+          "detail": "state.cycleSnapshots available"
+        },
+        {
+          "key": "method.startCycle",
+          "category": "support",
+          "passed": true,
+          "detail": "support startCycle available"
+        },
+        {
+          "key": "method.resumeUnfinishedWork",
+          "category": "support",
+          "passed": true,
+          "detail": "support resumeUnfinishedWork available"
+        },
+        {
+          "key": "method.getCycleSummary",
+          "category": "support",
+          "passed": true,
+          "detail": "support getCycleSummary available"
+        }
+      ]
+    }
+  ],
+  "bootstrapConfig": {
+    "agentId": "marketing-agent-v1",
+    "department": "marketing",
+    "profileId": "marketing-department-profile",
+    "enableCycleMemory": true,
+    "enableQueue": true,
+    "enableBoundary": true,
+    "enableHandoffContract": true,
+    "enableTemplateCompliance": true,
+    "createdAt": "2026-04-24T21:37:43.275Z"
+  },
+  "bootstrapHistory": [
+    {
+      "agentId": "marketing-agent-v1",
+      "department": "marketing",
+      "profileId": "marketing-department-profile",
+      "loadedCapabilities": [
+        "persistent_state",
+        "task_lifecycle",
+        "work_outputs",
+        "approval_session",
+        "task_queue",
+        "action_boundary",
+        "handoff_contract",
+        "operating_cycle_memory"
+      ],
+      "enabledFeatures": [
+        "task_queue",
+        "action_boundary",
+        "handoff_contract",
+        "operating_cycle_memory",
+        "template_compliance"
+      ],
+      "bootstrapSummary": "Bootstrapped marketing department agent with task queue, action boundary, handoff contract, operating cycle memory, template compliance enabled.",
+      "createdAt": "2026-04-24T21:37:43.275Z"
+    }
+  ],
+  "activeDepartmentProfile": {
+    "id": "marketing-department-profile",
+    "department": "marketing",
+    "displayName": "Marketing Department Agent",
+    "defaultHandoffTarget": "sales",
+    "capabilityPreset": [
+      "persistent_state",
+      "task_lifecycle",
+      "work_outputs",
+      "approval_session",
+      "task_queue",
+      "action_boundary",
+      "handoff_contract",
+      "operating_cycle_memory"
+    ],
+    "requiredOutputTypes": [
+      "campaign_brief",
+      "campaign_message_draft",
+      "channel_plan",
+      "sales_handoff_note"
+    ],
+    "approvalPolicyPreset": {
+      "approvalActionTypes": [
+        "approval_submission"
+      ],
+      "deniedActionTypes": [
+        "unknown_action"
+      ]
+    },
+    "outputPreset": {
+      "briefTitlePrefix": "Marketing",
+      "defaultChannels": [
+        "email",
+        "facebook",
+        "landing_page"
+      ],
+      "defaultCallToAction": "Book a product demo"
+    },
+    "createdAt": "2026-04-24T21:37:43.275Z",
+    "updatedAt": "2026-04-24T21:37:43.275Z"
+  },
+  "activeRuntimePolicy": {
+    "id": "marketing-runtime-policy",
+    "policyName": "Marketing Runtime Policy",
+    "version": "v2.5.0",
+    "department": "marketing",
+    "supportLevel": "mixed",
+    "approvalRequiredActionTypes": [
+      "approval_submission"
+    ],
+    "deniedActionTypes": [
+      "unknown_action",
+      "unknown_command"
+    ],
+    "allowedSupervisorCommands": [
+      "pause_cycle",
+      "resume_cycle",
+      "request_status_refresh",
+      "approve_pending_session",
+      "prioritize_task"
+    ],
+    "allowedIntakeSourceDepartments": [
+      "sales",
+      "operations",
+      "marketing"
+    ],
+    "allowedIntakeTargetDepartment": "marketing",
+    "defaultHandoffTarget": "sales",
+    "allowedToolAdapters": [
+      "file",
+      "notify",
+      "schedule"
+    ],
+    "notes": [
+      "Approval submission requires approval workflow.",
+      "Unknown actions and unknown supervisor commands are denied.",
+      "Marketing accepts intake from sales, operations, and marketing."
+    ],
+    "createdAt": "2026-04-24T21:37:43.275Z",
+    "updatedAt": "2026-04-24T21:37:43.275Z"
+  },
+  "lastRuntimePolicySummary": {
+    "policyId": "marketing-runtime-policy",
+    "policyName": "Marketing Runtime Policy",
+    "version": "v2.5.0",
+    "department": "marketing",
+    "supportLevel": "mixed",
+    "approvalRequiredCount": 1,
+    "deniedActionCount": 2,
+    "allowedSupervisorCommandCount": 5,
+    "allowedIntakeSourceCount": 3,
+    "allowedToolAdapterCount": 3,
+    "summaryLine": "Marketing Runtime Policy requires approval for 1 action type(s), denies 2 action type(s), allows 5 supervisor command(s), and supports 3 tool adapter(s)."
+  },
+  "supervisorCommands": [
+    {
+      "id": "supervisor-command-9aed8d48-67bb-4c44-83e0-cb0f50885e6a",
+      "commandType": "request_status_refresh",
+      "issuedBy": "supervisor_mock",
+      "note": "Refresh status before approval review",
+      "createdAt": "2026-04-24T21:37:43.299Z"
+    },
+    {
+      "id": "supervisor-command-09c960b7-032c-4971-9815-f548752b4225",
+      "commandType": "approve_pending_session",
+      "issuedBy": "supervisor_mock",
+      "note": "Approved by supervisor intake demo",
+      "createdAt": "2026-04-24T21:37:43.301Z"
+    },
+    {
+      "id": "supervisor-command-f2b08bc8-80dc-489c-bf9b-746984dcbbd0",
+      "commandType": "prioritize_task",
+      "issuedBy": "supervisor_mock",
+      "targetTaskId": "task-6333f270-6517-4115-bbc6-472330295fdf",
+      "note": "Promote referral program follow-up",
+      "createdAt": "2026-04-24T21:37:43.303Z"
+    },
+    {
+      "id": "supervisor-command-09eb3554-871c-45d2-b125-8b52dc9ace9b",
+      "commandType": "pause_cycle",
+      "issuedBy": "supervisor_mock",
+      "note": "Pause after approval command",
+      "createdAt": "2026-04-24T21:37:43.305Z"
+    },
+    {
+      "id": "supervisor-command-006189e4-d3d2-4978-8320-d8a4bed40c45",
+      "commandType": "resume_cycle",
+      "issuedBy": "supervisor_mock",
+      "note": "Resume unfinished work after pause",
+      "createdAt": "2026-04-24T21:37:43.307Z"
+    },
+    {
+      "id": "supervisor-command-acae8704-4c51-4505-8851-a7ae3129a87a",
+      "commandType": "unknown_command",
+      "issuedBy": "supervisor_mock",
+      "note": "Reject unknown supervisor command",
+      "createdAt": "2026-04-24T21:37:43.309Z"
+    }
+  ],
+  "supervisorCommandDecisions": [
+    {
+      "id": "supervisor-decision-38a9ddaa-86fe-46a4-8bee-1b4c10a5e466",
+      "commandId": "supervisor-command-9aed8d48-67bb-4c44-83e0-cb0f50885e6a",
+      "decision": "accepted",
+      "reason": "command accepted",
+      "createdAt": "2026-04-24T21:37:43.299Z"
+    },
+    {
+      "id": "supervisor-decision-5e66c254-ea08-4fca-b453-dd15f0cce184",
+      "commandId": "supervisor-command-09c960b7-032c-4971-9815-f548752b4225",
+      "decision": "accepted",
+      "reason": "command accepted",
+      "createdAt": "2026-04-24T21:37:43.301Z"
+    },
+    {
+      "id": "supervisor-decision-17d5f564-34f9-4e30-9236-af24f75f854c",
+      "commandId": "supervisor-command-f2b08bc8-80dc-489c-bf9b-746984dcbbd0",
+      "decision": "accepted",
+      "reason": "command accepted",
+      "createdAt": "2026-04-24T21:37:43.303Z"
+    },
+    {
+      "id": "supervisor-decision-17a5af7e-0912-4830-bfa8-9d29e295e871",
+      "commandId": "supervisor-command-09eb3554-871c-45d2-b125-8b52dc9ace9b",
+      "decision": "accepted",
+      "reason": "command accepted",
+      "createdAt": "2026-04-24T21:37:43.305Z"
+    },
+    {
+      "id": "supervisor-decision-f0cde17e-64e5-4674-87ef-6e55aa82fb76",
+      "commandId": "supervisor-command-006189e4-d3d2-4978-8320-d8a4bed40c45",
+      "decision": "accepted",
+      "reason": "command accepted",
+      "createdAt": "2026-04-24T21:37:43.307Z"
+    },
+    {
+      "id": "supervisor-decision-2eedf6de-0894-4110-99f3-f64149db26a7",
+      "commandId": "supervisor-command-acae8704-4c51-4505-8851-a7ae3129a87a",
+      "decision": "rejected",
+      "reason": "unknown supervisor command",
+      "createdAt": "2026-04-24T21:37:43.309Z"
+    }
+  ],
+  "supervisorCommandReceipts": [
+    {
+      "id": "supervisor-receipt-f5e89126-9c91-4547-85ac-a96efbf0b18f",
+      "commandId": "supervisor-command-9aed8d48-67bb-4c44-83e0-cb0f50885e6a",
+      "commandType": "request_status_refresh",
+      "status": "executed",
+      "summary": "status refreshed: Marketing Department Agent is waiting for approval with 1 pending approval session(s) and 1 blocked task(s).",
+      "createdAt": "2026-04-24T21:37:43.300Z"
+    },
+    {
+      "id": "supervisor-receipt-6c871218-b8cf-4b6e-b43a-2f84178defb7",
+      "commandId": "supervisor-command-09c960b7-032c-4971-9815-f548752b4225",
+      "commandType": "approve_pending_session",
+      "status": "executed",
+      "summary": "approved pending session approval-session-b31619f7-7d9c-406c-998d-d55d4a994560",
+      "createdAt": "2026-04-24T21:37:43.302Z"
+    },
+    {
+      "id": "supervisor-receipt-c3813c55-4745-4f84-8a5c-f4a85931a133",
+      "commandId": "supervisor-command-f2b08bc8-80dc-489c-bf9b-746984dcbbd0",
+      "commandType": "prioritize_task",
+      "status": "executed",
+      "summary": "prioritized task task-6333f270-6517-4115-bbc6-472330295fdf to high",
+      "createdAt": "2026-04-24T21:37:43.303Z"
+    },
+    {
+      "id": "supervisor-receipt-e0a44fb8-3d8d-42a3-b170-6ae9bc5caf6f",
+      "commandId": "supervisor-command-09eb3554-871c-45d2-b125-8b52dc9ace9b",
+      "commandType": "pause_cycle",
+      "status": "executed",
+      "summary": "paused cycle operating-cycle-3cba6782-9750-4d8b-b3e6-06dd13bb379f",
+      "createdAt": "2026-04-24T21:37:43.305Z"
+    },
+    {
+      "id": "supervisor-receipt-952470a7-211a-4f24-a2b5-2ed36790ea64",
+      "commandId": "supervisor-command-006189e4-d3d2-4978-8320-d8a4bed40c45",
+      "commandType": "resume_cycle",
+      "status": "executed",
+      "summary": "resumed cycle operating-cycle-ad4cfe80-4b0e-4e36-9359-af281e009530",
+      "createdAt": "2026-04-24T21:37:43.307Z"
+    }
+  ],
+  "interAgentIntakeContracts": [
+    {
+      "id": "inter-agent-intake-eaf78243-edb8-489a-98ce-deba9deb06ab",
+      "sourceAgentId": "sales-agent-v1",
+      "sourceDepartment": "sales",
+      "targetDepartment": "marketing",
+      "taskTitle": "Create Q3 Follow-Up Campaign",
+      "taskSummary": "Sales needs a follow-up campaign for qualified leads from the Q3 pipeline.",
+      "requestedAction": "Prepare a follow-up nurture campaign for late-stage leads",
+      "attachedOutputIds": [
+        "sales-brief-001"
+      ],
+      "priority": "high",
+      "note": "Handing this to marketing for campaign planning",
+      "createdAt": "2026-04-24T21:37:43.315Z"
+    },
+    {
+      "id": "inter-agent-intake-b5359db6-053e-4a17-9071-c6475cb557f8",
+      "sourceAgentId": "operations-agent-v1",
+      "sourceDepartment": "operations",
+      "targetDepartment": "finance",
+      "taskTitle": "",
+      "taskSummary": "This intake should fail because the target department is not marketing.",
+      "requestedAction": "Review intake validation mismatch",
+      "attachedOutputIds": [],
+      "priority": "normal",
+      "note": "Rejected intake example",
+      "createdAt": "2026-04-24T21:37:43.317Z"
+    }
+  ],
+  "interAgentIntakeDecisions": [
+    {
+      "id": "inter-agent-intake-decision-c4d2fbab-263c-4522-98a1-22f0bc8bd15f",
+      "intakeContractId": "inter-agent-intake-eaf78243-edb8-489a-98ce-deba9deb06ab",
+      "decision": "accepted",
+      "reason": "intake contract accepted",
+      "createdAt": "2026-04-24T21:37:43.315Z"
+    },
+    {
+      "id": "inter-agent-intake-decision-f0a7c23a-bb4a-4955-a944-0f801308bd9f",
+      "intakeContractId": "inter-agent-intake-b5359db6-053e-4a17-9071-c6475cb557f8",
+      "decision": "rejected",
+      "reason": "target department mismatch",
+      "createdAt": "2026-04-24T21:37:43.317Z"
+    }
+  ],
+  "interAgentIntakeReceipts": [
+    {
+      "id": "inter-agent-intake-receipt-9c1bb933-ec4b-4d00-87df-799eec974d66",
+      "intakeContractId": "inter-agent-intake-eaf78243-edb8-489a-98ce-deba9deb06ab",
+      "status": "converted",
+      "createdTaskId": "task-a691accf-354e-4e02-a218-94f5bb65bb6a",
+      "summary": "converted inter-agent intake into internal task Create Q3 Follow-Up Campaign",
+      "createdAt": "2026-04-24T21:37:43.315Z"
+    },
+    {
+      "id": "inter-agent-intake-receipt-1d038d60-cee0-4a96-bd77-d1fe445d608f",
+      "intakeContractId": "inter-agent-intake-b5359db6-053e-4a17-9071-c6475cb557f8",
+      "status": "rejected",
+      "summary": "rejected inter-agent intake: target department mismatch",
+      "createdAt": "2026-04-24T21:37:43.317Z"
+    }
+  ],
+  "toolAdapterExecutions": [
+    {
+      "id": "tool-adapter-execution-464e19b5-c1a6-4616-9972-de67fb56b1b8",
+      "adapterKey": "file",
+      "taskId": "task-a691accf-354e-4e02-a218-94f5bb65bb6a",
+      "action": "write_brief",
+      "status": "success",
+      "summary": "mock file adapter stored campaign brief",
+      "createdAt": "2026-04-24T21:37:43.322Z"
+    },
+    {
+      "id": "tool-adapter-execution-dff5efe1-68bc-49eb-98d5-daf64d17412d",
+      "adapterKey": "notify",
+      "taskId": "task-a691accf-354e-4e02-a218-94f5bb65bb6a",
+      "action": "notify_review_ready",
+      "status": "success",
+      "summary": "mock notify adapter sent internal review notice",
+      "createdAt": "2026-04-24T21:37:43.324Z"
+    },
+    {
+      "id": "tool-adapter-execution-25662a14-e07e-4fc3-a951-4882503ba1ae",
+      "adapterKey": "schedule",
+      "taskId": "task-a691accf-354e-4e02-a218-94f5bb65bb6a",
+      "action": "reserve_campaign_window",
+      "status": "success",
+      "summary": "mock schedule adapter reserved campaign window",
+      "createdAt": "2026-04-24T21:37:43.326Z"
+    },
+    {
+      "id": "tool-adapter-execution-6e3b1d01-7623-4a52-8081-e56aace5e5a7",
+      "adapterKey": "file",
+      "taskId": "task-a691accf-354e-4e02-a218-94f5bb65bb6a",
+      "action": "unsupported_action",
+      "status": "failed",
+      "summary": "mock file adapter does not support action unsupported_action",
+      "createdAt": "2026-04-24T21:37:43.328Z"
+    }
+  ],
+  "lastCapabilityManifest": {
+    "agentId": "marketing-agent-v1",
+    "department": "marketing",
+    "templateVersion": "v2.8.0",
+    "profileId": "marketing-department-profile",
+    "totalCapabilities": 14,
+    "enabledCapabilities": 14,
+    "mockCapabilities": 7,
+    "supervisorAccessibleCapabilities": 2,
+    "generatedAt": "2026-04-24T22:19:39.448Z",
+    "items": [
+      {
+        "key": "persistent_state",
+        "category": "state",
+        "supportLevel": "enabled",
+        "enabled": true,
+        "mockBacked": false,
+        "supervisorAccessible": false,
+        "summary": "Persistent state is enabled and backed by local state.json storage."
+      },
+      {
+        "key": "task_lifecycle",
+        "category": "lifecycle",
+        "supportLevel": "mock",
+        "enabled": true,
+        "mockBacked": true,
+        "supervisorAccessible": false,
+        "summary": "Task lifecycle is mock-backed with deterministic planning, execution, and state persistence placeholders."
+      },
+      {
+        "key": "work_outputs",
+        "category": "output",
+        "supportLevel": "mock",
+        "enabled": true,
+        "mockBacked": true,
+        "supervisorAccessible": false,
+        "summary": "Work outputs are mock-backed (draft-only) with campaign briefs, message drafts, channel plans, and sales handoff notes."
+      },
+      {
+        "key": "approval_session",
+        "category": "approval",
+        "supportLevel": "enabled",
+        "enabled": true,
+        "mockBacked": false,
+        "supervisorAccessible": false,
+        "summary": "Approval sessions are enabled with review, revision, resubmit, and approval history flow."
+      },
+      {
+        "key": "task_queue",
+        "category": "queue",
+        "supportLevel": "mock",
+        "enabled": true,
+        "mockBacked": true,
+        "supervisorAccessible": false,
+        "summary": "Task queue is mock-backed with deterministic priority ordering and auto-continue task selection."
+      },
+      {
+        "key": "action_boundary",
+        "category": "boundary",
+        "supportLevel": "mock",
+        "enabled": true,
+        "mockBacked": true,
+        "supervisorAccessible": false,
+        "summary": "Action boundary is mock-backed with local deterministic policy evaluation for allowed, approval-required, and denied execution paths."
+      },
+      {
+        "key": "handoff_contract",
+        "category": "handoff",
+        "supportLevel": "partial",
+        "enabled": true,
+        "mockBacked": false,
+        "supervisorAccessible": false,
+        "summary": "Handoff contract support is enabled with validation and queueing for downstream sales handoff."
+      },
+      {
+        "key": "operating_cycle_memory",
+        "category": "cycle",
+        "supportLevel": "enabled",
+        "enabled": true,
+        "mockBacked": false,
+        "supervisorAccessible": false,
+        "summary": "Operating cycle memory is enabled with cycle snapshots, pause, resume, and completion tracking."
+      },
+      {
+        "key": "template_contract",
+        "category": "template",
+        "supportLevel": "enabled",
+        "enabled": true,
+        "mockBacked": false,
+        "supervisorAccessible": false,
+        "summary": "Template contract is enabled so this agent can act as a reusable department-agent base template."
+      },
+      {
+        "key": "bootstrap_profile",
+        "category": "bootstrap",
+        "supportLevel": "enabled",
+        "enabled": true,
+        "mockBacked": false,
+        "supervisorAccessible": false,
+        "summary": "Bootstrap profile is enabled with features: task_queue, action_boundary, handoff_contract, operating_cycle_memory, template_compliance."
+      },
+      {
+        "key": "agent_status_contract",
+        "category": "status",
+        "supportLevel": "enabled",
+        "enabled": true,
+        "mockBacked": false,
+        "supervisorAccessible": true,
+        "summary": "Agent status contract is enabled for external status inspection across queue, tasks, approvals, boundary, handoff, outputs, and cycles."
+      },
+      {
+        "key": "supervisor_intake",
+        "category": "supervisor",
+        "supportLevel": "mock",
+        "enabled": true,
+        "mockBacked": true,
+        "supervisorAccessible": true,
+        "summary": "Supervisor intake is mock-backed with local commands for pause, resume, status refresh, approval, and task prioritization."
+      },
+      {
+        "key": "inter_agent_intake",
+        "category": "intake",
+        "supportLevel": "mock",
+        "enabled": true,
+        "mockBacked": true,
+        "supervisorAccessible": false,
+        "summary": "Inter-agent intake is mock-backed with local contract validation and conversion into internal marketing tasks."
+      },
+      {
+        "key": "tool_adapter_contract",
+        "category": "tooling",
+        "supportLevel": "mock",
+        "enabled": true,
+        "mockBacked": true,
+        "supervisorAccessible": false,
+        "summary": "Tool adapter contract is mock-backed with local adapters registered for file, notify, schedule."
+      }
+    ],
+    "summaryLine": "marketing agent exposes 14 capabilities, with 14 enabled, 7 mock-backed, and 2 supervisor-accessible."
+  },
+  "lastCloneReadinessReport": {
+    "agentId": "marketing-agent-v1",
+    "department": "marketing",
+    "templateVersion": "v2.8.0",
+    "readinessStatus": "ready",
+    "reusableFoundationCount": 15,
+    "marketingSpecificCount": 5,
+    "requiredCloneStepCount": 9,
+    "checkedAt": "2026-04-24T22:19:39.448Z",
+    "items": [
+      {
+        "key": "persistent_state_contract",
+        "category": "reusable_foundation",
+        "summary": "Persistent state contract is reusable as shared department-agent foundation.",
+        "actionRequired": false
+      },
+      {
+        "key": "task_lifecycle_contract",
+        "category": "reusable_foundation",
+        "summary": "Task lifecycle contract is reusable as shared department-agent foundation.",
+        "actionRequired": false
+      },
+      {
+        "key": "approval_session_contract",
+        "category": "reusable_foundation",
+        "summary": "Approval session contract is reusable as shared department-agent foundation.",
+        "actionRequired": false
+      },
+      {
+        "key": "queue_auto_continue_contract",
+        "category": "reusable_foundation",
+        "summary": "Queue auto-continue contract is reusable as shared department-agent foundation.",
+        "actionRequired": false
+      },
+      {
+        "key": "action_boundary_contract",
+        "category": "reusable_foundation",
+        "summary": "Action boundary contract is reusable as shared department-agent foundation.",
+        "actionRequired": false
+      },
+      {
+        "key": "handoff_contract",
+        "category": "reusable_foundation",
+        "summary": "Handoff contract is reusable as shared department-agent foundation.",
+        "actionRequired": false
+      },
+      {
+        "key": "operating_cycle_memory_contract",
+        "category": "reusable_foundation",
+        "summary": "Operating cycle memory contract is reusable as shared department-agent foundation.",
+        "actionRequired": false
+      },
+      {
+        "key": "template_contract",
+        "category": "reusable_foundation",
+        "summary": "Template contract is reusable as shared department-agent foundation.",
+        "actionRequired": false
+      },
+      {
+        "key": "bootstrap_profile_contract",
+        "category": "reusable_foundation",
+        "summary": "Bootstrap and profile contract is reusable as shared department-agent foundation.",
+        "actionRequired": false
+      },
+      {
+        "key": "agent_status_contract",
+        "category": "reusable_foundation",
+        "summary": "Agent status contract is reusable as shared department-agent foundation.",
+        "actionRequired": false
+      },
+      {
+        "key": "supervisor_intake_contract",
+        "category": "reusable_foundation",
+        "summary": "Supervisor intake contract is reusable as shared department-agent foundation.",
+        "actionRequired": false
+      },
+      {
+        "key": "inter_agent_intake_contract",
+        "category": "reusable_foundation",
+        "summary": "Inter-agent intake contract is reusable as shared department-agent foundation.",
+        "actionRequired": false
+      },
+      {
+        "key": "tool_adapter_contract",
+        "category": "reusable_foundation",
+        "summary": "Tool adapter contract is reusable as shared department-agent foundation.",
+        "actionRequired": false
+      },
+      {
+        "key": "capability_manifest_contract",
+        "category": "reusable_foundation",
+        "summary": "Capability manifest contract is reusable as shared department-agent foundation.",
+        "actionRequired": false
+      },
+      {
+        "key": "runtime_policy_contract",
+        "category": "reusable_foundation",
+        "summary": "Runtime policy contract is reusable as shared department-agent foundation.",
+        "actionRequired": false
+      },
+      {
+        "key": "marketing_department_profile",
+        "category": "marketing_specific",
+        "summary": "Marketing department profile must be replaced when cloning to another department.",
+        "actionRequired": true
+      },
+      {
+        "key": "marketing_output_preset",
+        "category": "marketing_specific",
+        "summary": "Marketing output preset must be replaced when cloning to another department.",
+        "actionRequired": true
+      },
+      {
+        "key": "marketing_default_handoff_target_sales",
+        "category": "marketing_specific",
+        "summary": "Marketing default handoff target to sales is marketing-specific and must be reviewed for clones.",
+        "actionRequired": true
+      },
+      {
+        "key": "marketing_runtime_policy_defaults",
+        "category": "marketing_specific",
+        "summary": "Marketing runtime policy defaults are marketing-specific and must be replaced for the target department.",
+        "actionRequired": true
+      },
+      {
+        "key": "marketing_demo_content_examples",
+        "category": "marketing_specific",
+        "summary": "Marketing demo content examples must be replaced when cloning to another department.",
+        "actionRequired": true
+      },
+      {
+        "key": "rename_agent_identity",
+        "category": "required_clone_step",
+        "summary": "Agent identity must be renamed for the target department clone.",
+        "actionRequired": true
+      },
+      {
+        "key": "replace_department_profile",
+        "category": "required_clone_step",
+        "summary": "Department profile must be reviewed and replaced for the target department.",
+        "actionRequired": true
+      },
+      {
+        "key": "replace_runtime_policy",
+        "category": "required_clone_step",
+        "summary": "Runtime policy must be reviewed and replaced for the target department.",
+        "actionRequired": true
+      },
+      {
+        "key": "replace_output_preset",
+        "category": "required_clone_step",
+        "summary": "Output preset must be replaced for the target department.",
+        "actionRequired": true
+      },
+      {
+        "key": "replace_handoff_target",
+        "category": "required_clone_step",
+        "summary": "Handoff target must be reviewed and replaced for the target department.",
+        "actionRequired": true
+      },
+      {
+        "key": "replace_marketing_specific_demo_content",
+        "category": "required_clone_step",
+        "summary": "Marketing-specific demo content must be replaced for the target department.",
+        "actionRequired": true
+      },
+      {
+        "key": "review_allowed_intake_source_departments",
+        "category": "required_clone_step",
+        "summary": "Allowed intake source departments must be reviewed for the target department.",
+        "actionRequired": true
+      },
+      {
+        "key": "review_allowed_supervisor_commands",
+        "category": "required_clone_step",
+        "summary": "Allowed supervisor commands must be reviewed for the target department.",
+        "actionRequired": true
+      },
+      {
+        "key": "verify_tool_adapter_usage_for_target_department",
+        "category": "required_clone_step",
+        "summary": "Tool adapter usage must be verified for the target department.",
+        "actionRequired": true
+      }
+    ],
+    "summaryLine": "Marketing Agent is clone-ready with 15 reusable foundation items and 9 required clone steps."
+  },
+  "lastReleaseContract": {
+    "agentId": "marketing-agent-v1",
+    "department": "marketing",
+    "releaseVersion": "v2.8.0",
+    "templateVersion": "v2.8.0",
+    "readinessStatus": "mostly_ready",
+    "releaseScopeSummary": "Release scope includes 8 sealed local marketing runtime areas spanning packaging, bootstrap, governance, content operations, readiness reporting, and local publish execution for the marketing department agent.",
+    "includedCapabilityCount": 17,
+    "mockFeatureCount": 7,
+    "knownLimitCount": 5,
+    "checkedAt": "2026-04-24T22:19:39.448Z",
+    "items": [
+      {
+        "key": "department_agent_foundation_release",
+        "category": "release_scope",
+        "summary": "This release packages the marketing department agent as a sealed local runtime for intake, planning, approvals, reporting, and publish orchestration."
+      },
+      {
+        "key": "clone_ready_release",
+        "category": "release_scope",
+        "summary": "This release includes clone readiness and reusable department-start reporting for future marketing runtime launches."
+      },
+      {
+        "key": "template_bootstrap_release",
+        "category": "release_scope",
+        "summary": "This release includes template contract, bootstrap profile, and startup configuration support."
+      },
+      {
+        "key": "runtime_policy_release",
+        "category": "release_scope",
+        "summary": "This release includes runtime policy, action boundary, and execution gating contract support."
+      },
+      {
+        "key": "status_and_manifest_release",
+        "category": "release_scope",
+        "summary": "This release includes status, capability manifest, release summary, and health reporting contracts."
+      },
+      {
+        "key": "marketing_content_operations_release",
+        "category": "release_scope",
+        "summary": "This release includes campaign brief, CTA, drafting, queue, calendar, and publish candidate surfaces."
+      },
+      {
+        "key": "marketing_readiness_release",
+        "category": "release_scope",
+        "summary": "This release includes marketing readiness, operating cycle memory, and handoff summary surfaces."
+      },
+      {
+        "key": "auto_frontline_publish_release",
+        "category": "release_scope",
+        "summary": "This release includes local auto-publish execution, approval flow, receipts, and trace history."
+      },
+      {
+        "key": "persistent_state",
+        "category": "included_capability",
+        "summary": "Persistent state is included in the local marketing runtime release."
+      },
+      {
+        "key": "task_lifecycle",
+        "category": "included_capability",
+        "summary": "Task lifecycle is included in the local marketing runtime release."
+      },
+      {
+        "key": "work_outputs",
+        "category": "included_capability",
+        "summary": "Work outputs are included in the local marketing runtime release."
+      },
+      {
+        "key": "approval_session",
+        "category": "included_capability",
+        "summary": "Approval session is included in the local marketing runtime release."
+      },
+      {
+        "key": "task_queue",
+        "category": "included_capability",
+        "summary": "Task queue and auto-continue are included in the local marketing runtime release."
+      },
+      {
+        "key": "action_boundary",
+        "category": "included_capability",
+        "summary": "Action boundary is included in the local marketing runtime release."
+      },
+      {
+        "key": "handoff_contract",
+        "category": "included_capability",
+        "summary": "Handoff contract is included in the local marketing runtime release."
+      },
+      {
+        "key": "operating_cycle_memory",
+        "category": "included_capability",
+        "summary": "Operating cycle memory is included in the local marketing runtime release."
+      },
+      {
+        "key": "template_contract",
+        "category": "included_capability",
+        "summary": "Template contract is included in the local marketing runtime release."
+      },
+      {
+        "key": "bootstrap_profile",
+        "category": "included_capability",
+        "summary": "Bootstrap profile is included in the local marketing runtime release."
+      },
+      {
+        "key": "agent_status_contract",
+        "category": "included_capability",
+        "summary": "Agent status contract is included in the local marketing runtime release."
+      },
+      {
+        "key": "supervisor_intake",
+        "category": "included_capability",
+        "summary": "Supervisor intake is included in the local marketing runtime release."
+      },
+      {
+        "key": "inter_agent_intake",
+        "category": "included_capability",
+        "summary": "Inter-agent intake is included in the local marketing runtime release."
+      },
+      {
+        "key": "tool_adapter_contract",
+        "category": "included_capability",
+        "summary": "Tool adapter contract is included in the local marketing runtime release."
+      },
+      {
+        "key": "capability_manifest",
+        "category": "included_capability",
+        "summary": "Capability manifest is included in the local marketing runtime release."
+      },
+      {
+        "key": "runtime_policy",
+        "category": "included_capability",
+        "summary": "Runtime policy is included in the local marketing runtime release."
+      },
+      {
+        "key": "clone_readiness",
+        "category": "included_capability",
+        "summary": "Clone readiness is included in the local marketing runtime release."
+      },
+      {
+        "key": "mock_outputs",
+        "category": "mock_feature",
+        "summary": "Marketing work outputs remain mock-backed in this release."
+      },
+      {
+        "key": "mock_tool_adapters",
+        "category": "mock_feature",
+        "summary": "Tool adapters remain mock-backed in this release."
+      },
+      {
+        "key": "mock_supervisor_commands",
+        "category": "mock_feature",
+        "summary": "Supervisor command handling remains mock-backed in this release."
+      },
+      {
+        "key": "mock_inter_agent_intake",
+        "category": "mock_feature",
+        "summary": "Inter-agent intake remains mock-backed in this release."
+      },
+      {
+        "key": "mock_policy_driven_execution",
+        "category": "mock_feature",
+        "summary": "Policy-driven execution is local and deterministic in this release."
+      },
+      {
+        "key": "no_real_external_platform_execution",
+        "category": "known_limit",
+        "summary": "No real external platform execution is included in this release."
+      },
+      {
+        "key": "no_real_supervisor_service",
+        "category": "known_limit",
+        "summary": "No real supervisor service is included in this release."
+      },
+      {
+        "key": "no_real_multi_agent_network",
+        "category": "known_limit",
+        "summary": "No real multi-agent network is included in this release."
+      },
+      {
+        "key": "no_real_policy_engine",
+        "category": "known_limit",
+        "summary": "No real policy engine is included in this release."
+      },
+      {
+        "key": "no_real_release_pipeline",
+        "category": "known_limit",
+        "summary": "No real release pipeline is included in this release."
+      }
+    ],
+    "summaryLine": "Marketing Agent v2.8.0 is mostly ready as a sealed local marketing runtime package with 17 included capabilities, 7 documented mock-backed release features, and 5 known limits."
+  },
+  "currentTask": "Launch Q2 Product Campaign",
+  "lastCompletedStep": "request_approval",
+  "nextSuggestedStep": "handoff_to_sales",
+  "pendingApprovals": [],
+  "handoffQueue": [],
+  "contentPlanHistory": [
+    {
+      "contentPlanId": "content-plan-marketing-001",
+      "campaignTheme": "Limited drop inquiry push",
+      "audienceIntent": "People who saw the new arrivals and need a quick reason to ask about stock.",
+      "contentGoal": "inquiry_generation",
+      "primaryMessage": "New arrivals are available in limited quantities; message us now for size and stock confirmation.",
+      "platformTargets": [
+        "facebook_page",
+        "instagram_business",
+        "email"
+      ],
+      "suggestedContentAngles": [
+        "Limited-time outfit highlight",
+        "Popular size availability reminder",
+        "Fast stock inquiry call-to-action"
+      ],
+      "plannedAtLabel": "2026-04-24T21:37:43.344Z"
+    }
+  ],
+  "contentCTAHistory": [
+    {
+      "ctaId": "cta-content-plan-marketing-001-inquiry",
+      "ctaType": "dm_prompt",
+      "ctaText": "DM us the keyword STOCK to check your size today",
+      "ctaIntent": "start_inquiry",
+      "destinationHint": "facebook_page_inbox",
+      "createdAtLabel": "2026-04-24T21:37:43.344Z"
+    }
+  ],
+  "contentDraftHistory": [
+    {
+      "contentDraftId": "content-draft-content-plan-marketing-001-facebook_page",
+      "contentPlanId": "content-plan-marketing-001",
+      "ctaId": "cta-content-plan-marketing-001-inquiry",
+      "headline": "Limited stock is moving fast",
+      "hookLine": "See the new arrivals before the popular sizes are gone.",
+      "bodySummary": "New arrivals are available in limited quantities; message us now for size and stock confirmation. Focus the copy on quick stock questions, simple outfit value, and a low-friction message CTA for social feed post.",
+      "callToAction": "DM us the keyword STOCK to check your size today",
+      "visualDirection": "Use a clean product image, one highlighted outfit detail, and a short availability label.",
+      "platformTarget": "facebook_page",
+      "draftStatus": "ready_for_review",
+      "createdAtLabel": "2026-04-24T21:37:43.344Z"
+    }
+  ],
+  "contentQueue": [
+    {
+      "queueItemId": "queue-item-marketing-001",
+      "contentDraftId": "content-draft-content-plan-marketing-001-facebook_page",
+      "platformTarget": "facebook_page",
+      "scheduledLabel": "next_business_day_morning",
+      "queuePriority": "high",
+      "queueStatus": "scheduled",
+      "queuedAtLabel": "2026-04-24T21:37:43.344Z"
+    }
+  ],
+  "autoPublishHistory": [
+    {
+      "autoPublishId": "auto-publish-queue-item-marketing-001",
+      "selectedQueueItemId": "queue-item-marketing-001",
+      "contentDraftId": "content-draft-content-plan-marketing-001-facebook_page",
+      "platformTarget": "facebook_page",
+      "selectionStatus": "selected",
+      "selectionReason": "Scheduled queue item selected for auto publish.",
+      "selectedAtLabel": "2026-04-24T21:37:43.349Z"
+    }
+  ],
+  "publishExecutionHistory": [
+    {
+      "publishExecutionId": "publish-execution-content-draft-content-plan-marketing-001-facebook_page",
+      "contentDraftId": "content-draft-content-plan-marketing-001-facebook_page",
+      "platformTarget": "facebook_page",
+      "executionMode": "auto_publish_execute",
+      "executionStatus": "executed",
+      "executionSummary": "Auto publish moved content-draft-content-plan-marketing-001-facebook_page to facebook_page execution.",
+      "executedAtLabel": "2026-04-24T21:37:43.350Z"
+    }
+  ],
+  "publishReceiptHistory": [
+    {
+      "publishReceiptId": "publish-receipt-publish-execution-content-draft-content-plan-marketing-001-facebook_page",
+      "publishExecutionId": "publish-execution-content-draft-content-plan-marketing-001-facebook_page",
+      "receiptStatus": "delivered_to_frontline",
+      "receiptSummary": "Publish receipt recorded for content-draft-content-plan-marketing-001-facebook_page on facebook_page.",
+      "recordedAtLabel": "2026-04-24T21:37:43.350Z"
+    }
+  ],
+  "lastContentPlan": {
+    "contentPlanId": "content-plan-marketing-001",
+    "campaignTheme": "Limited drop inquiry push",
+    "audienceIntent": "People who saw the new arrivals and need a quick reason to ask about stock.",
+    "contentGoal": "inquiry_generation",
+    "primaryMessage": "New arrivals are available in limited quantities; message us now for size and stock confirmation.",
+    "platformTargets": [
+      "facebook_page",
+      "instagram_business",
+      "email"
+    ],
+    "suggestedContentAngles": [
+      "Limited-time outfit highlight",
+      "Popular size availability reminder",
+      "Fast stock inquiry call-to-action"
+    ],
+    "plannedAtLabel": "2026-04-24T21:37:43.344Z"
+  },
+  "lastContentDraft": {
+    "contentDraftId": "content-draft-content-plan-marketing-001-facebook_page",
+    "contentPlanId": "content-plan-marketing-001",
+    "ctaId": "cta-content-plan-marketing-001-inquiry",
+    "headline": "Limited stock is moving fast",
+    "hookLine": "See the new arrivals before the popular sizes are gone.",
+    "bodySummary": "New arrivals are available in limited quantities; message us now for size and stock confirmation. Focus the copy on quick stock questions, simple outfit value, and a low-friction message CTA for social feed post.",
+    "callToAction": "DM us the keyword STOCK to check your size today",
+    "visualDirection": "Use a clean product image, one highlighted outfit detail, and a short availability label.",
+    "platformTarget": "facebook_page",
+    "draftStatus": "ready_for_review",
+    "createdAtLabel": "2026-04-24T21:37:43.344Z"
+  },
+  "lastPostingSummary": "1 queue item(s); 1 scheduled or ready for publish. queueItemId=queue-item-marketing-001; contentDraftId=content-draft-content-plan-marketing-001-facebook_page; platformTarget=facebook_page; scheduledLabel=next_business_day_morning; queuePriority=high; queueStatus=scheduled; queuedAtLabel=2026-04-24T21:37:43.344Z.",
+  "lastContentCalendarSummary": {
+    "totalPlannedItems": 1,
+    "totalQueuedItems": 1,
+    "totalReadyForReview": 1,
+    "totalScheduledItems": 1,
+    "primaryPlatforms": [
+      "facebook_page"
+    ],
+    "topCampaignTheme": "Limited drop inquiry push"
+  },
+  "lastPublishCandidateSummary": {
+    "publishCandidateId": "publish-candidate-content-draft-content-plan-marketing-001-facebook_page",
+    "contentDraftId": "content-draft-content-plan-marketing-001-facebook_page",
+    "platformTarget": "facebook_page",
+    "publishReadiness": "review_needed",
+    "publishReasonSummary": "Draft has headline, hook, body summary, CTA, and scheduled queue placement.",
+    "approvalHint": "ready_for_approval",
+    "createdAtLabel": "2026-04-24T21:37:43.344Z"
+  },
+  "lastMarketingReadinessSummary": {
+    "contentPlanningReady": true,
+    "ctaReady": true,
+    "draftingReady": true,
+    "postingQueueReady": true,
+    "calendarReady": true,
+    "publishCandidateReady": true,
+    "inquiryGenerationReady": true,
+    "generatedAtLabel": "2026-04-24T21:37:43.344Z",
+    "summaryLine": "Marketing readiness: planning=true, CTA=true, draft=true, queue=true, calendar=true, publishCandidate=true, inquiryGeneration=true. generatedAtLabel=2026-04-24T21:37:43.344Z; contentPlanId=content-plan-marketing-001; ctaId=cta-content-plan-marketing-001-inquiry; contentDraftId=content-draft-content-plan-marketing-001-facebook_page; queueItemId=queue-item-marketing-001; publishCandidateId=publish-candidate-content-draft-content-plan-marketing-001-facebook_page."
+  },
+  "lastAutoPublishSummary": "Auto publish selected draft content-draft-content-plan-marketing-001-facebook_page for facebook_page; queue item queue-item-marketing-001 can move without manual handoff. autoPublishId=auto-publish-queue-item-marketing-001; selectionStatus=selected; selectionReason=Scheduled queue item selected for auto publish.; selectedAtLabel=2026-04-24T21:37:43.349Z; selectedQueueItemId=queue-item-marketing-001; contentDraftId=content-draft-content-plan-marketing-001-facebook_page; platformTarget=facebook_page. Auto publish moved content-draft-content-plan-marketing-001-facebook_page to facebook_page execution. publishExecutionId=publish-execution-content-draft-content-plan-marketing-001-facebook_page; contentDraftId=content-draft-content-plan-marketing-001-facebook_page; platformTarget=facebook_page; executionMode=auto_publish_execute; executionStatus=executed; executedAtLabel=2026-04-24T21:37:43.350Z. Publish receipt recorded for content-draft-content-plan-marketing-001-facebook_page on facebook_page. publishReceiptId=publish-receipt-publish-execution-content-draft-content-plan-marketing-001-facebook_page; publishExecutionId=publish-execution-content-draft-content-plan-marketing-001-facebook_page; receiptStatus=delivered_to_frontline; recordedAtLabel=2026-04-24T21:37:43.350Z.",
+  "updatedAt": "2026-04-24T22:19:39.448Z"
+}

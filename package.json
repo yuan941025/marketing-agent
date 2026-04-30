@@ -1,0 +1,32 @@
+{
+  "name": "marketing-agent-v1",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Sealed local marketing runtime for intake, planning, approvals, reporting, and publish orchestration.",
+  "main": "dist/start.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "npm run build:cli && npm run build:ui",
+    "build:cli": "tsc -p tsconfig.json",
+    "build:ui": "vite build",
+    "test": "npm run build && node dist/state/stateStoreInit.test.js",
+    "demo": "npm run build && node dist/index.js",
+    "demo:readonly": "npm run build && node -e \"process.env.MARKETING_AGENT_DEMO_NO_PERSIST='1'; require('child_process').spawnSync(process.execPath,['dist/index.js'],{stdio:'inherit',env:process.env});\"",
+    "run:marketing": "npm run build:cli && node dist/api/runMarketing.js",
+    "preview": "vite preview",
+    "start": "node dist/start.js"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^6.0.1",
+    "typescript": "^5.8.3",
+    "vite": "^8.0.10"
+  },
+  "dependencies": {
+    "lucide-react": "^1.14.0",
+    "react": "^19.2.5",
+    "react-dom": "^19.2.5"
+  }
+}
